@@ -1,0 +1,4103 @@
+{
+  "generatedAt": "2026-12-11T17:31:07.242Z",
+  "login": "fk0u",
+  "name": "Al-Ghani Desta Setyawan",
+  "followers": 144,
+  "publicRepos": 154,
+  "totalStars": 238,
+  "totalForks": 19,
+  "contributions": {
+    "total": 4724,
+    "commits": 3427,
+    "pullRequests": 428,
+    "issues": 244,
+    "reviews": 5,
+    "restricted": 548,
+    "days": [
+      {
+        "date": "2025-12-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-10",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-11",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2025-12-12",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2025-12-13",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2025-12-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-16",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2025-12-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-20",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2025-12-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-24",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2025-12-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-28",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2025-12-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-31",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-01-01",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-01-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-06",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-01-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-08",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-01-09",
+        "count": 11,
+        "level": 1
+      },
+      {
+        "date": "2026-01-10",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-01-11",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-01-12",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-01-13",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-01-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-15",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-01-16",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-01-17",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-01-18",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-01-19",
+        "count": 12,
+        "level": 1
+      },
+      {
+        "date": "2026-01-20",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-01-21",
+        "count": 11,
+        "level": 1
+      },
+      {
+        "date": "2026-01-22",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-01-23",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-01-24",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-01-25",
+        "count": 15,
+        "level": 1
+      },
+      {
+        "date": "2026-01-26",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-01-27",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-29",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-01-30",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-01-31",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-02-01",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-02-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-04",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-02-05",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-08",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-02-09",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-11",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-02-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-14",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-02-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-02-17",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-19",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-02-20",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-02-21",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-02-22",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-02-23",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-02-24",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-02-25",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-02-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-27",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-02-28",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-03-01",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-03-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-04",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-05",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-07",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-03-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-03-10",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-03-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-12",
+        "count": 23,
+        "level": 1
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-14",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-03-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-18",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-03-19",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-21",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-25",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-03-26",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-03-27",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-03-28",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-03-29",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-03-30",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-03-31",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-01",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-04-08",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-16",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-04-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-23",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-25",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-04-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-30",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-05-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-17",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-05-18",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-26",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-02",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-06-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-08",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-06-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-11",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-06-12",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-16",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-18",
+        "count": 6,
+        "level": 1
+      },
+      {
+        "date": "2026-06-19",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-20",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-06-21",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-26",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-06-27",
+        "count": 27,
+        "level": 2
+      },
+      {
+        "date": "2026-06-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-30",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-07-01",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-07-02",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-07-03",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-05",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-06",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-08",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-07-09",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-07-10",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-11",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-12",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-14",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-15",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-16",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-07-17",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-18",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-07-20",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-07-21",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-22",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-07-23",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-07-24",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-07-25",
+        "count": 50,
+        "level": 3
+      },
+      {
+        "date": "2026-07-26",
+        "count": 15,
+        "level": 1
+      },
+      {
+        "date": "2026-07-27",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-07-28",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-07-29",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-07-30",
+        "count": 62,
+        "level": 3
+      },
+      {
+        "date": "2026-07-31",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-01",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-08-02",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-08-03",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-08-04",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-08-05",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-06",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-08-07",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-08",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-09",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-10",
+        "count": 19,
+        "level": 1
+      },
+      {
+        "date": "2026-08-11",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-12",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-13",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-08-14",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-08-15",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-16",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-17",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-18",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-19",
+        "count": 35,
+        "level": 2
+      },
+      {
+        "date": "2026-08-20",
+        "count": 25,
+        "level": 2
+      },
+      {
+        "date": "2026-08-21",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-22",
+        "count": 32,
+        "level": 2
+      },
+      {
+        "date": "2026-08-23",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-08-24",
+        "count": 27,
+        "level": 2
+      },
+      {
+        "date": "2026-08-25",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-26",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-08-27",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-08-28",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-29",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-08-30",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-08-31",
+        "count": 25,
+        "level": 2
+      },
+      {
+        "date": "2026-09-01",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-09-02",
+        "count": 23,
+        "level": 1
+      },
+      {
+        "date": "2026-09-03",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-09-04",
+        "count": 25,
+        "level": 2
+      },
+      {
+        "date": "2026-09-05",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-09-06",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-07",
+        "count": 31,
+        "level": 2
+      },
+      {
+        "date": "2026-09-08",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-09-09",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-09-10",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-11",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-12",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-13",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-14",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-15",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-09-16",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-09-17",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-18",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-09-19",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-20",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-21",
+        "count": 30,
+        "level": 2
+      },
+      {
+        "date": "2026-09-22",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-09-23",
+        "count": 21,
+        "level": 1
+      },
+      {
+        "date": "2026-09-24",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-09-25",
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-09-26",
+        "count": 33,
+        "level": 2
+      },
+      {
+        "date": "2026-09-27",
+        "count": 29,
+        "level": 2
+      },
+      {
+        "date": "2026-09-28",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-09-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-01",
+        "count": 37,
+        "level": 2
+      },
+      {
+        "date": "2026-10-02",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-10-03",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-10-04",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-06",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-07",
+        "count": 25,
+        "level": 2
+      },
+      {
+        "date": "2026-10-08",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-10-09",
+        "count": 46,
+        "level": 2
+      },
+      {
+        "date": "2026-10-10",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-10-11",
+        "count": 74,
+        "level": 4
+      },
+      {
+        "date": "2026-10-12",
+        "count": 37,
+        "level": 2
+      },
+      {
+        "date": "2026-10-13",
+        "count": 36,
+        "level": 2
+      },
+      {
+        "date": "2026-10-14",
+        "count": 42,
+        "level": 2
+      },
+      {
+        "date": "2026-10-15",
+        "count": 26,
+        "level": 2
+      },
+      {
+        "date": "2026-10-16",
+        "count": 27,
+        "level": 2
+      },
+      {
+        "date": "2026-10-17",
+        "count": 50,
+        "level": 3
+      },
+      {
+        "date": "2026-10-18",
+        "count": 64,
+        "level": 3
+      },
+      {
+        "date": "2026-10-19",
+        "count": 33,
+        "level": 2
+      },
+      {
+        "date": "2026-10-20",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-10-21",
+        "count": 25,
+        "level": 2
+      },
+      {
+        "date": "2026-10-22",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-10-23",
+        "count": 47,
+        "level": 2
+      },
+      {
+        "date": "2026-10-24",
+        "count": 56,
+        "level": 3
+      },
+      {
+        "date": "2026-10-25",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-10-26",
+        "count": 13,
+        "level": 1
+      },
+      {
+        "date": "2026-10-27",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-10-28",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-10-29",
+        "count": 29,
+        "level": 2
+      },
+      {
+        "date": "2026-10-30",
+        "count": 14,
+        "level": 1
+      },
+      {
+        "date": "2026-10-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-01",
+        "count": 8,
+        "level": 1
+      },
+      {
+        "date": "2026-11-02",
+        "count": 27,
+        "level": 2
+      },
+      {
+        "date": "2026-11-03",
+        "count": 46,
+        "level": 2
+      },
+      {
+        "date": "2026-11-04",
+        "count": 19,
+        "level": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 40,
+        "level": 2
+      },
+      {
+        "date": "2026-11-06",
+        "count": 34,
+        "level": 2
+      },
+      {
+        "date": "2026-11-07",
+        "count": 19,
+        "level": 1
+      },
+      {
+        "date": "2026-11-08",
+        "count": 44,
+        "level": 2
+      },
+      {
+        "date": "2026-11-09",
+        "count": 84,
+        "level": 4
+      },
+      {
+        "date": "2026-11-10",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-11-11",
+        "count": 66,
+        "level": 3
+      },
+      {
+        "date": "2026-11-12",
+        "count": 61,
+        "level": 3
+      },
+      {
+        "date": "2026-11-13",
+        "count": 53,
+        "level": 3
+      },
+      {
+        "date": "2026-11-14",
+        "count": 107,
+        "level": 4
+      },
+      {
+        "date": "2026-11-15",
+        "count": 47,
+        "level": 2
+      },
+      {
+        "date": "2026-11-16",
+        "count": 39,
+        "level": 2
+      },
+      {
+        "date": "2026-11-17",
+        "count": 25,
+        "level": 2
+      },
+      {
+        "date": "2026-11-18",
+        "count": 20,
+        "level": 1
+      },
+      {
+        "date": "2026-11-19",
+        "count": 24,
+        "level": 2
+      },
+      {
+        "date": "2026-11-20",
+        "count": 30,
+        "level": 2
+      },
+      {
+        "date": "2026-11-21",
+        "count": 44,
+        "level": 2
+      },
+      {
+        "date": "2026-11-22",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-23",
+        "count": 88,
+        "level": 4
+      },
+      {
+        "date": "2026-11-24",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-11-25",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 28,
+        "level": 2
+      },
+      {
+        "date": "2026-11-27",
+        "count": 31,
+        "level": 2
+      },
+      {
+        "date": "2026-11-28",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 10,
+        "level": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 40,
+        "level": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 69,
+        "level": 3
+      },
+      {
+        "date": "2026-12-02",
+        "count": 88,
+        "level": 4
+      },
+      {
+        "date": "2026-12-03",
+        "count": 94,
+        "level": 4
+      },
+      {
+        "date": "2026-12-04",
+        "count": 73,
+        "level": 4
+      },
+      {
+        "date": "2026-12-05",
+        "count": 48,
+        "level": 3
+      },
+      {
+        "date": "2026-12-06",
+        "count": 48,
+        "level": 3
+      },
+      {
+        "date": "2026-12-07",
+        "count": 48,
+        "level": 3
+      },
+      {
+        "date": "2026-12-08",
+        "count": 51,
+        "level": 3
+      },
+      {
+        "date": "2026-12-09",
+        "count": 72,
+        "level": 4
+      },
+      {
+        "date": "2026-12-10",
+        "count": 75,
+        "level": 4
+      },
+      {
+        "date": "2026-12-11",
+        "count": 59,
+        "level": 3
+      }
+    ]
+  },
+  "streak": {
+    "current": 19,
+    "longest": 50
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 26570059
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 13635384
+    },
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "bytes": 4273550
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 3501770
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "bytes": 2704943
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "bytes": 1616583
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "bytes": 1601062
+    },
+    {
+      "name": "Go",
+      "color": "#00ADD8",
+      "bytes": 770231
+    }
+  ],
+  "repos": [
+    {
+      "name": "fk0u",
+      "description": "Config files for my GitHub profile.",
+      "url": "https://github.com/fk0u/fk0u",
+      "stars": 2,
+      "forks": 0,
+      "pushedAt": "2026-12-11T17:30:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "once-home",
+      "description": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
+      "url": "https://github.com/fk0u/once-home",
+      "stars": 210,
+      "forks": 3,
+      "pushedAt": "2026-12-11T17:01:33Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Kotlin",
+        "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "isms-galangan",
+      "description": "ISMS — Integrated Shipyard Management System (prototype) untuk galangan kapal tugboat",
+      "url": "https://github.com/fk0u/isms-galangan",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-10T14:05:47Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "mochy-tv-lite",
+      "description": "A modern, cool, sleek music player. made with <3",
+      "url": "https://github.com/fk0u/mochy-tv-lite",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T12:16:43Z",
+      "isFork": true,
+      "isArchived": false,
+      "language": {
+        "name": "Kotlin",
+        "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "tahoe-arcade",
+      "description": "Tahoe Arcade — 100% Native 60 FPS Android TV PS5-style Games Hub, Original 60 FPS Games, Virtual Phone Gamepad (Tahoe Deck Pro MK-II) & Web Client. Synchronized companion to fk0u/tahoe-tv.",
+      "url": "https://github.com/fk0u/tahoe-arcade",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-02T15:00:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "GDScript",
+        "color": "#355570"
+      }
+    },
+    {
+      "name": "MockLocation",
+      "description": "Aplikasi Android untuk lokasi palsu tanpa root — teleport, rute GPX & joystick melayang. Kotlin + Jetpack Compose.",
+      "url": "https://github.com/fk0u/MockLocation",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-01T01:38:57Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Kotlin",
+        "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "classpause",
+      "description": "ClassPause — STACK 2026 semifinal prototype (team bug itu fitur)",
+      "url": "https://github.com/fk0u/classpause",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-27T17:25:34Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "senandika",
+      "description": "Jurnal perjalanan kopi pribadi: PWA offline-first dengan rekomendasi dari algoritma klasik (tanpa AI generatif).",
+      "url": "https://github.com/fk0u/senandika",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-27T11:11:43Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "gateview",
+      "description": "Ultra-light ambient desktop dashboard for macOS: clock, prayer times, weather, now playing — lives on your wallpaper.",
+      "url": "https://github.com/fk0u/gateview",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-26T06:07:04Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Swift",
+        "color": "#F05138"
+      }
+    },
+    {
+      "name": "tipack",
+      "description": "Installer interaktif dev tools untuk laptop mahasiswa Teknik Informatika — Windows, macOS & Linux. Satu perintah, wizard, 180+ aplikasi.",
+      "url": "https://github.com/fk0u/tipack",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-26T03:51:17Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Shell",
+        "color": "#89e051"
+      }
+    },
+    {
+      "name": "dasarPemrograman_CPP",
+      "description": null,
+      "url": "https://github.com/fk0u/dasarPemrograman_CPP",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-24T07:44:33Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "poszya",
+      "description": null,
+      "url": "https://github.com/fk0u/poszya",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-20T05:19:40Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "touchfeel",
+      "description": "Make non-Apple laptop touchscreens feel like touch on macOS (Hackintosh, VoodooI2C)",
+      "url": "https://github.com/fk0u/touchfeel",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-13T01:38:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Swift",
+        "color": "#F05138"
+      }
+    },
+    {
+      "name": "anti-trap-order",
+      "description": "Anti Trap Order (ATO) — A20 Culture Technology for Digital Guardians | Prototype",
+      "url": "https://github.com/fk0u/anti-trap-order",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-10T15:37:01Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "thinkpad-l390-opencore-efi",
+      "description": "OpenCore EFI for Lenovo ThinkPad L390 Hackintosh (macOS Ventura 13.7.8)",
+      "url": "https://github.com/fk0u/thinkpad-l390-opencore-efi",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-09T11:59:35Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "ASL",
+        "color": "#8b978e"
+      }
+    },
+    {
+      "name": "pos-crm-saas",
+      "description": "Proyek Latihan",
+      "url": "https://github.com/fk0u/pos-crm-saas",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-04T04:46:13Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "swot",
+      "description": "Identify email addresses or domains names that belong to colleges or universities. Help automate the process of approving or rejecting academic discounts.",
+      "url": "https://github.com/fk0u/swot",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-02T01:05:50Z",
+      "isFork": true,
+      "isArchived": false,
+      "language": {
+        "name": "Kotlin",
+        "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "SiPenDosa",
+      "description": "SiPenDosa adalah sistem pengingat jadwal perkuliahan otomatis dan terjadwal yang ditujukan kepada dosen pengampu mata kuliah. Nama ini diambil dari akronim resmi: \"Sistem Pengingat Dosen Saatnya\".",
+      "url": "https://github.com/fk0u/SiPenDosa",
+      "stars": 2,
+      "forks": 0,
+      "pushedAt": "2026-10-26T08:56:45Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Go",
+        "color": "#00ADD8"
+      }
+    },
+    {
+      "name": "cleanyourtv-webos",
+      "description": "Tahoe-style (tvOS 26 Liquid Glass) launcher & debloat for LG webOS TV",
+      "url": "https://github.com/fk0u/cleanyourtv-webos",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-10-24T13:22:34Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "ruas",
+      "description": "Universal Code Intelligence Engine with Merciless Calibration & Multilingual Graph Retrieval",
+      "url": "https://github.com/fk0u/ruas",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-10-17T13:56:07Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "AortaLink",
+      "description": "Open source blood pressure tracker & hypertension management app. Multi-profile, automatic AHA/WHO classification, beautiful doctor-ready PDF reports, offline-first PWA. Built for patients, families, and caregivers.",
+      "url": "https://github.com/fk0u/AortaLink",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-10-04T12:45:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "HambaLang",
+      "description": null,
+      "url": "https://github.com/fk0u/HambaLang",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-10-01T05:38:52Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "SIPPER-TI",
+      "description": null,
+      "url": "https://github.com/fk0u/SIPPER-TI",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-09-29T07:50:13Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "activity",
+      "description": null,
+      "url": "https://github.com/fk0u/activity",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-09-28T11:07:05Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "LuminoPlayer",
+      "description": null,
+      "url": "https://github.com/fk0u/LuminoPlayer",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-09-21T12:27:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "AetherKeys",
+      "description": null,
+      "url": "https://github.com/fk0u/AetherKeys",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-09-16T14:36:28Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "prototype_IntegratedShipyardManagementSystem",
+      "description": null,
+      "url": "https://github.com/fk0u/prototype_IntegratedShipyardManagementSystem",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-09-02T14:01:09Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "cekresi",
+      "description": null,
+      "url": "https://github.com/fk0u/cekresi",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-09-01T16:09:31Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Nyala_RangkingsUMKT",
+      "description": null,
+      "url": "https://github.com/fk0u/Nyala_RangkingsUMKT",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-08-31T11:51:29Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "KOS_MASTAIMM",
+      "description": "Lorem Ipsum Dolor Sit Amet.",
+      "url": "https://github.com/fk0u/KOS_MASTAIMM",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-08-13T16:13:43Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "AortaLink_AndroidApp",
+      "description": null,
+      "url": "https://github.com/fk0u/AortaLink_AndroidApp",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-08-04T16:39:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    },
+    {
+      "name": "IF_UMKT_26",
+      "description": "\"one-stop hub\" resmi bagi mahasiswa baru untuk mempercepat adaptasi akademik, meminimalisir pertanyaan berulang di grup WhatsApp angkatan, dan menyajikan informasi secara terpusat, modern, dan bebas dari AI slop.",
+      "url": "https://github.com/fk0u/IF_UMKT_26",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-25T14:49:22Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Pro_Pangkat",
+      "description": null,
+      "url": "https://github.com/fk0u/Pro_Pangkat",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-24T04:27:32Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "TypstFlow",
+      "description": null,
+      "url": "https://github.com/fk0u/TypstFlow",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-22T07:47:56Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Hartono_CulinaryGroup",
+      "description": null,
+      "url": "https://github.com/fk0u/Hartono_CulinaryGroup",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-20T04:51:15Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "VTSave",
+      "description": null,
+      "url": "https://github.com/fk0u/VTSave",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-20T03:44:18Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Template_MicroUKM_PisangCaramel",
+      "description": null,
+      "url": "https://github.com/fk0u/Template_MicroUKM_PisangCaramel",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-18T05:06:41Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Litexly_Feed2",
+      "description": "Lorem Ipsum Dolor Sit Amet.",
+      "url": "https://github.com/fk0u/Litexly_Feed2",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-16T05:43:06Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "hp-victus-15-amd-hackintosh",
+      "description": "OpenCore EFI for HP Victus 15-fb0009ax (AMD Ryzen 5 5600H) running macOS Ventura.",
+      "url": "https://github.com/fk0u/hp-victus-15-amd-hackintosh",
+      "stars": 3,
+      "forks": 0,
+      "pushedAt": "2026-07-12T09:17:20Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      }
+    },
+    {
+      "name": "HyprStart",
+      "description": null,
+      "url": "https://github.com/fk0u/HyprStart",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-09T06:48:37Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Faclie.com",
+      "description": null,
+      "url": "https://github.com/fk0u/Faclie.com",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-08T14:45:49Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Keepix",
+      "description": null,
+      "url": "https://github.com/fk0u/Keepix",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-07-01T06:08:52Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Svelte",
+        "color": "#ff3e00"
+      }
+    },
+    {
+      "name": "dayakKenyah",
+      "description": "Kamus Bahasa Daerah Dayak Kenyah adalah aplikasi web yang menyediakan kumpulan kosakata bahasa Dayak Kenyah beserta terjemahannya dalam bahasa Indonesia.",
+      "url": "https://github.com/fk0u/dayakKenyah",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-01T05:08:45Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "VibeCode",
+      "description": "VibeCode is a professional code editor built for Android phones and tablets, designed to be the best mobile IDE alternative for developers who don't have access to a laptop. ",
+      "url": "https://github.com/fk0u/VibeCode",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-07-01T05:05:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Kotlin",
+        "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "lks-provinsi-ghani",
+      "description": "Fundy adalah aplikasi Progressive Web Application (PWA) yang dirancang untuk manajemen keuangan pribadi dan dompet multi-mata uang.",
+      "url": "https://github.com/fk0u/lks-provinsi-ghani",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-06-30T10:43:04Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "VOIDCAFE",
+      "description": null,
+      "url": "https://github.com/fk0u/VOIDCAFE",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-06-11T00:51:59Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "GasAja",
+      "description": null,
+      "url": "https://github.com/fk0u/GasAja",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-06-02T13:03:25Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "Examinator",
+      "description": "Examinator adalah platform Computer-Based Test (CBT) modern yang berfokus pada integritas ujian dan performa tinggi.",
+      "url": "https://github.com/fk0u/Examinator",
+      "stars": 0,
+      "forks": 1,
+      "pushedAt": "2026-04-08T11:29:56Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "EventUp",
+      "description": null,
+      "url": "https://github.com/fk0u/EventUp",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-04-08T07:29:28Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "TanesaLTHLK",
+      "description": null,
+      "url": "https://github.com/fk0u/TanesaLTHLK",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-04-01T14:05:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "NapasDulu",
+      "description": null,
+      "url": "https://github.com/fk0u/NapasDulu",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-03-31T12:10:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "KILOUX",
+      "description": null,
+      "url": "https://github.com/fk0u/KILOUX",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-03-21T05:17:19Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "AstroBioQuanta",
+      "description": null,
+      "url": "https://github.com/fk0u/AstroBioQuanta",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-03-16T14:17:50Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "RestoOS",
+      "description": null,
+      "url": "https://github.com/fk0u/RestoOS",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-02-25T03:14:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "editvideo-kelas",
+      "description": null,
+      "url": "https://github.com/fk0u/editvideo-kelas",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-02-22T17:19:04Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "link-in-bio",
+      "description": null,
+      "url": "https://github.com/fk0u/link-in-bio",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-02-17T06:16:18Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "RestaurantOrderSystem_MobileApps",
+      "description": null,
+      "url": "https://github.com/fk0u/RestaurantOrderSystem_MobileApps",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-02-16T15:58:51Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      }
+    },
+    {
+      "name": "RestaurantIonicApp",
+      "description": null,
+      "url": "https://github.com/fk0u/RestaurantIonicApp",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-02-14T15:56:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "pkaltim-tim04",
+      "description": "Platform Pariwisata Berkelanjutan & Event Tahunan Kalimantan Timur",
+      "url": "https://github.com/fk0u/pkaltim-tim04",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-02-10T11:52:24Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Burnout_Buster",
+      "description": null,
+      "url": "https://github.com/fk0u/Burnout_Buster",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-02-08T13:03:38Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      }
+    },
+    {
+      "name": "pkaltim",
+      "description": "Program Mini Web SMK Negeri 7 Samarinda - XII PPLG 1",
+      "url": "https://github.com/fk0u/pkaltim",
+      "stars": 3,
+      "forks": 12,
+      "pushedAt": "2026-02-05T00:37:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "EduPath",
+      "description": null,
+      "url": "https://github.com/fk0u/EduPath",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-01-19T15:36:49Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "webanimate-pklReport",
+      "description": null,
+      "url": "https://github.com/fk0u/webanimate-pklReport",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-01-14T02:21:04Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "mulyonotes-app",
+      "description": null,
+      "url": "https://github.com/fk0u/mulyonotes-app",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-01-12T08:55:37Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "EcoMine",
+      "description": null,
+      "url": "https://github.com/fk0u/EcoMine",
+      "stars": 1,
+      "forks": 2,
+      "pushedAt": "2026-01-12T02:18:05Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "RestaurantOrderSystem",
+      "description": null,
+      "url": "https://github.com/fk0u/RestaurantOrderSystem",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-01-10T14:45:56Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "resto-",
+      "description": null,
+      "url": "https://github.com/fk0u/resto-",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-01-10T11:43:39Z",
+      "isFork": true,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "polyforge",
+      "description": null,
+      "url": "https://github.com/fk0u/polyforge",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-12-28T05:04:25Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "ourcreativity",
+      "description": null,
+      "url": "https://github.com/fk0u/ourcreativity",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-12-24T07:06:54Z",
+      "isFork": true,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "compro-semakmur",
+      "description": "Company Profile for SEMAKMUR",
+      "url": "https://github.com/fk0u/compro-semakmur",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-12-11T02:23:10Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "noljudi",
+      "description": null,
+      "url": "https://github.com/fk0u/noljudi",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-12-07T06:50:16Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "kouportfolio-v5",
+      "description": "Modern iOS-Style Portfolio Website with Apple Glass UI",
+      "url": "https://github.com/fk0u/kouportfolio-v5",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-12-01T06:00:59Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "NusantaraRecipe-Mobile",
+      "description": null,
+      "url": "https://github.com/fk0u/NusantaraRecipe-Mobile",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-11-20T01:43:48Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      }
+    },
+    {
+      "name": "MacOS-Replica",
+      "description": null,
+      "url": "https://github.com/fk0u/MacOS-Replica",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-11-19T06:18:00Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "gerobackend",
+      "description": null,
+      "url": "https://github.com/fk0u/gerobackend",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-11-14T02:30:44Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "PHP",
+        "color": "#4F5D95"
+      }
+    },
+    {
+      "name": "PerpusUSK",
+      "description": null,
+      "url": "https://github.com/fk0u/PerpusUSK",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-11-13T07:03:39Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "PHP",
+        "color": "#4F5D95"
+      }
+    },
+    {
+      "name": "perpusk",
+      "description": null,
+      "url": "https://github.com/fk0u/perpusk",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-11-07T15:44:31Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "suratgen",
+      "description": null,
+      "url": "https://github.com/fk0u/suratgen",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-10-29T03:35:23Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "propangkat-laravel-1",
+      "description": null,
+      "url": "https://github.com/fk0u/propangkat-laravel-1",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-10-24T06:00:27Z",
+      "isFork": true,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "KamusKenyahMobile",
+      "description": null,
+      "url": "https://github.com/fk0u/KamusKenyahMobile",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-10-13T08:01:37Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      }
+    },
+    {
+      "name": "Semakmur-LabelGen",
+      "description": null,
+      "url": "https://github.com/fk0u/Semakmur-LabelGen",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-10-10T14:48:22Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "Sekilas-Sistem-Kehadiran-Kelas",
+      "description": null,
+      "url": "https://github.com/fk0u/Sekilas-Sistem-Kehadiran-Kelas",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-10-02T07:27:13Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      }
+    },
+    {
+      "name": "yuklibur.id",
+      "description": null,
+      "url": "https://github.com/fk0u/yuklibur.id",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-09-29T03:25:39Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "PHP",
+        "color": "#4F5D95"
+      }
+    },
+    {
+      "name": "ViMusic",
+      "description": "An Android application for streaming music from YouTube Music.",
+      "url": "https://github.com/fk0u/ViMusic",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-09-22T13:17:34Z",
+      "isFork": true,
+      "isArchived": false,
+      "language": {
+        "name": "Kotlin",
+        "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "ActoBazar",
+      "description": null,
+      "url": "https://github.com/fk0u/ActoBazar",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-09-10T15:07:20Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "pakelink-next",
+      "description": null,
+      "url": "https://github.com/fk0u/pakelink-next",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-09-03T02:53:27Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "PakeLink",
+      "description": "Under Development : Project Gabut",
+      "url": "https://github.com/fk0u/PakeLink",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-09-03T01:34:05Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "propangkat-laravel",
+      "description": "Sistem terintegrasi untuk memudahkan proses kenaikan pangkat pegawai di lingkungan Dinas Pendidikan dan Kebudayaan Provinsi Kalimantan Timur. ProPangkat menghadirkan solusi digital yang memudahkan pengajuan, verifikasi, dan monitoring proses kenaikan pangkat.",
+      "url": "https://github.com/fk0u/propangkat-laravel",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-09-02T13:57:22Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Blade",
+        "color": "#f7523f"
+      }
+    },
+    {
+      "name": "JagoKoding-Dicoding",
+      "description": null,
+      "url": "https://github.com/fk0u/JagoKoding-Dicoding",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-09-02T07:50:37Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "d9627b3d9fdaf9ab9bb1ad942932e87cd14c122c",
+      "description": null,
+      "url": "https://github.com/fk0u/d9627b3d9fdaf9ab9bb1ad942932e87cd14c122c",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-08-28T07:52:33Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    },
+    {
+      "name": "SeJasa---SewaJasa-untuk-Keperluan-Kamu",
+      "description": null,
+      "url": "https://github.com/fk0u/SeJasa---SewaJasa-untuk-Keperluan-Kamu",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-08-18T09:33:24Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "quizapp-jhic",
+      "description": null,
+      "url": "https://github.com/fk0u/quizapp-jhic",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-07-22T00:57:57Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "PatunganApp",
+      "description": null,
+      "url": "https://github.com/fk0u/PatunganApp",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-07-19T10:16:50Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "SEC2025TASK",
+      "description": null,
+      "url": "https://github.com/fk0u/SEC2025TASK",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-06-21T10:32:55Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      }
+    },
+    {
+      "name": "FetchingAPI",
+      "description": null,
+      "url": "https://github.com/fk0u/FetchingAPI",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-05-22T07:16:02Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Vue",
+        "color": "#41b883"
+      }
+    },
+    {
+      "name": "FetchingAPI-Mobile",
+      "description": null,
+      "url": "https://github.com/fk0u/FetchingAPI-Mobile",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-05-22T06:01:38Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    },
+    {
+      "name": "PerpusV3",
+      "description": null,
+      "url": "https://github.com/fk0u/PerpusV3",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-05-21T06:36:59Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "PHP",
+        "color": "#4F5D95"
+      }
+    },
+    {
+      "name": "TMng_APP",
+      "description": null,
+      "url": "https://github.com/fk0u/TMng_APP",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-04-17T07:05:32Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    },
+    {
+      "name": "class-schedule",
+      "description": null,
+      "url": "https://github.com/fk0u/class-schedule",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-04-14T06:05:07Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "DrinkReminder",
+      "description": null,
+      "url": "https://github.com/fk0u/DrinkReminder",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2025-04-14T05:58:11Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "thr-app",
+      "description": null,
+      "url": "https://github.com/fk0u/thr-app",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-31T15:45:19Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "FetchJson",
+      "description": null,
+      "url": "https://github.com/fk0u/FetchJson",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T12:11:33Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Vue",
+        "color": "#41b883"
+      }
+    },
+    {
+      "name": "UKS-v7.1",
+      "description": null,
+      "url": "https://github.com/fk0u/UKS-v7.1",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T12:08:07Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "Advanced-Traffic-Manipulation-Web-Viewer",
+      "description": null,
+      "url": "https://github.com/fk0u/Advanced-Traffic-Manipulation-Web-Viewer",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T12:02:55Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "Warteg-Actune-Point-of-Sale-System",
+      "description": null,
+      "url": "https://github.com/fk0u/Warteg-Actune-Point-of-Sale-System",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T12:00:16Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Java",
+        "color": "#b07219"
+      }
+    },
+    {
+      "name": "Parking-System.py",
+      "description": null,
+      "url": "https://github.com/fk0u/Parking-System.py",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:55:14Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "Manajemen-Anggota-Kelas-Web",
+      "description": null,
+      "url": "https://github.com/fk0u/Manajemen-Anggota-Kelas-Web",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:52:02Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "Teleprompter--Pratice-",
+      "description": null,
+      "url": "https://github.com/fk0u/Teleprompter--Pratice-",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:49:05Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "face.py",
+      "description": null,
+      "url": "https://github.com/fk0u/face.py",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:47:44Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "WordSpin-Preloader",
+      "description": null,
+      "url": "https://github.com/fk0u/WordSpin-Preloader",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:46:08Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "KOU-Linktree",
+      "description": null,
+      "url": "https://github.com/fk0u/KOU-Linktree",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:40:39Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "kou-news",
+      "description": null,
+      "url": "https://github.com/fk0u/kou-news",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:39:28Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "DeepChat",
+      "description": null,
+      "url": "https://github.com/fk0u/DeepChat",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:37:25Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "DDoS-Simulation",
+      "description": null,
+      "url": "https://github.com/fk0u/DDoS-Simulation",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-16T11:35:37Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "Kamus-Dayak-Kenyah",
+      "description": "Kamus Bahasa Daerah Dayak Kenyah adalah aplikasi web yang menyediakan kumpulan kosakata bahasa Dayak Kenyah beserta terjemahannya dalam bahasa Indonesia. ",
+      "url": "https://github.com/fk0u/Kamus-Dayak-Kenyah",
+      "stars": 4,
+      "forks": 1,
+      "pushedAt": "2025-03-15T12:56:45Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "InvoiceV2",
+      "description": null,
+      "url": "https://github.com/fk0u/InvoiceV2",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-03-05T11:43:11Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
+      "name": "MuslimAPP",
+      "description": null,
+      "url": "https://github.com/fk0u/MuslimAPP",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-02-25T05:51:25Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "KOU-PS",
+      "description": null,
+      "url": "https://github.com/fk0u/KOU-PS",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2025-01-16T13:17:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "Lombawebdesign-classmeet",
+      "description": null,
+      "url": "https://github.com/fk0u/Lombawebdesign-classmeet",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-12-18T09:54:46Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "CyberSave",
+      "description": null,
+      "url": "https://github.com/fk0u/CyberSave",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-12-14T01:08:13Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "CSS",
+        "color": "#663399"
+      }
+    },
+    {
+      "name": "ArcPixel",
+      "description": null,
+      "url": "https://github.com/fk0u/ArcPixel",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-12-14T01:03:03Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "ToolsbyKOU",
+      "description": null,
+      "url": "https://github.com/fk0u/ToolsbyKOU",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-12-09T00:55:45Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "InvoiceMaker",
+      "description": null,
+      "url": "https://github.com/fk0u/InvoiceMaker",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-12-08T14:32:02Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "KOUGames",
+      "description": null,
+      "url": "https://github.com/fk0u/KOUGames",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-12-08T07:06:38Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "FilmLoom",
+      "description": null,
+      "url": "https://github.com/fk0u/FilmLoom",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-11-20T07:09:27Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "Recaven",
+      "description": null,
+      "url": "https://github.com/fk0u/Recaven",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-10-03T01:09:11Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "CSS",
+        "color": "#663399"
+      }
+    },
+    {
+      "name": "BTUKS",
+      "description": null,
+      "url": "https://github.com/fk0u/BTUKS",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-09-10T01:39:44Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "PHP",
+        "color": "#4F5D95"
+      }
+    },
+    {
+      "name": "tugas.kou.my.id",
+      "description": "nothing",
+      "url": "https://github.com/fk0u/tugas.kou.my.id",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-08-27T03:21:49Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "DRAFT-Wartek-Prototype",
+      "description": null,
+      "url": "https://github.com/fk0u/DRAFT-Wartek-Prototype",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-08-16T06:10:52Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "portofolio",
+      "description": null,
+      "url": "https://github.com/fk0u/portofolio",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-07-21T07:21:34Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "CSS",
+        "color": "#663399"
+      }
+    },
+    {
+      "name": "tools.kou.my.id",
+      "description": null,
+      "url": "https://github.com/fk0u/tools.kou.my.id",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-07-12T14:43:29Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "CSS",
+        "color": "#663399"
+      }
+    },
+    {
+      "name": "WhatsApp-Link-Generator",
+      "description": null,
+      "url": "https://github.com/fk0u/WhatsApp-Link-Generator",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-07-06T07:30:11Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "CSS",
+        "color": "#663399"
+      }
+    },
+    {
+      "name": "COMINGACT",
+      "description": null,
+      "url": "https://github.com/fk0u/COMINGACT",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-07-01T17:05:15Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "CSS",
+        "color": "#663399"
+      }
+    },
+    {
+      "name": "cek-khodam",
+      "description": null,
+      "url": "https://github.com/fk0u/cek-khodam",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-06-21T03:24:12Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "py-warteg",
+      "description": null,
+      "url": "https://github.com/fk0u/py-warteg",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-05-25T11:07:48Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "warteg-java",
+      "description": null,
+      "url": "https://github.com/fk0u/warteg-java",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-05-25T11:01:49Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Java",
+        "color": "#b07219"
+      }
+    },
+    {
+      "name": "Java-MenuWarteg",
+      "description": null,
+      "url": "https://github.com/fk0u/Java-MenuWarteg",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-05-07T01:06:11Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Java",
+        "color": "#b07219"
+      }
+    },
+    {
+      "name": "countdown-uts1",
+      "description": null,
+      "url": "https://github.com/fk0u/countdown-uts1",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2024-03-13T23:14:39Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      }
+    },
+    {
+      "name": "Manajemen-Bazar",
+      "description": null,
+      "url": "https://github.com/fk0u/Manajemen-Bazar",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-12-08T07:48:43Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "bazar",
+      "description": null,
+      "url": "https://github.com/fk0u/bazar",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-12-08T07:45:18Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    },
+    {
+      "name": "biografi-pahlawan",
+      "description": null,
+      "url": "https://github.com/fk0u/biografi-pahlawan",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-11-16T00:41:25Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "Generate-Kelompok-Python",
+      "description": "Generate Kelompok Random dengan Bahasa Python",
+      "url": "https://github.com/fk0u/Generate-Kelompok-Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-10-08T11:25:16Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "parking-management-system",
+      "description": null,
+      "url": "https://github.com/fk0u/parking-management-system",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-10-02T13:48:29Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "Volume-Control-with-Python",
+      "description": null,
+      "url": "https://github.com/fk0u/Volume-Control-with-Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-30T02:42:08Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "Python-Resultan",
+      "description": "Solve your Physic Homework. with Python",
+      "url": "https://github.com/fk0u/Python-Resultan",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-15T10:37:24Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "Exponent-python",
+      "description": "Solve your Math (Exponent) Homework with This Tools",
+      "url": "https://github.com/fk0u/Exponent-python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-15T10:20:08Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "Youtube-Downloader",
+      "description": null,
+      "url": "https://github.com/fk0u/Youtube-Downloader",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-14T05:41:46Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      }
+    },
+    {
+      "name": "iptv-indonesia-leaks",
+      "description": null,
+      "url": "https://github.com/fk0u/iptv-indonesia-leaks",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-12T13:29:30Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    },
+    {
+      "name": "generate-kelompok-zeyn",
+      "description": "Buat Kelompok dan Generate Dengan Cepat dan Mudah.",
+      "url": "https://github.com/fk0u/generate-kelompok-zeyn",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-11T10:37:24Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Vue",
+        "color": "#41b883"
+      }
+    },
+    {
+      "name": "task-todolist",
+      "description": null,
+      "url": "https://github.com/fk0u/task-todolist",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-11T06:04:40Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "simple-calculator",
+      "description": "A Simple and User Friendly Calculator with Basic Programming Language (HTML,CSS and JS)",
+      "url": "https://github.com/fk0u/simple-calculator",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-10T15:25:20Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "forum-web-pratice",
+      "description": null,
+      "url": "https://github.com/fk0u/forum-web-pratice",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-10T15:02:24Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      }
+    },
+    {
+      "name": "voting-app",
+      "description": null,
+      "url": "https://github.com/fk0u/voting-app",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-10T14:55:40Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "Java",
+        "color": "#b07219"
+      }
+    },
+    {
+      "name": "fk0u.github.io",
+      "description": null,
+      "url": "https://github.com/fk0u/fk0u.github.io",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2023-09-10T07:01:41Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": null
+    }
+  ],
+  "activity": [
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged a PR in",
+      "at": "2026-12-11T17:00:19Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Opened a PR in",
+      "at": "2026-12-11T16:52:23Z"
+    },
+    {
+      "kind": "push",
+      "repo": "once-home",
+      "detail": "Pushed to",
+      "at": "2026-12-10T12:27:03Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged a PR in",
+      "at": "2026-12-11T15:03:22Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged a PR in",
+      "at": "2026-12-11T14:45:34Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged a PR in",
+      "at": "2026-12-11T14:24:11Z"
+    },
+    {
+      "kind": "push",
+      "repo": "once-home",
+      "detail": "Pushed to",
+      "at": "2026-12-10T04:32:28Z"
+    }
+  ],
+  "release": {
+    "repo": "once-home",
+    "tag": "v4.0.6",
+    "publishedAt": "2026-12-10T15:56:20Z",
+    "downloads": 4079,
+    "releaseCount": 51
+  }
+}
