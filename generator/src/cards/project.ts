@@ -5,6 +5,7 @@ import type { ProfileData, Theme } from "../types.ts";
 
 const W = 490;
 const H = 236;
+const MIN_STARS = 10;
 
 interface Stat {
   readonly value: string;
@@ -17,18 +18,15 @@ function stats(card: ProjectCard, data: ProfileData): { stats: Stat[]; foot: str
   }
   const now = new Date(data.generatedAt);
   const repo = data.repos.find((r) => r.name.toLowerCase() === card.repo.toLowerCase());
-  const out: Stat[] = [];
+  const out: Stat[] = [...(card.metrics ?? [])];
   if (card.withRelease && data.release) {
     out.push({ value: data.release.tag, label: "latest" });
     out.push({ value: compact(data.release.downloads), label: "downloads" });
   }
-  if (repo) {
-    out.push({ value: compact(repo.stars), label: "stars" });
-    if (out.length < 3) out.push({ value: compact(repo.forks), label: "forks" });
-  }
-  const foot = repo
-    ? `github.com/${data.login}/${repo.name} · pushed ${relative(repo.pushedAt, now)}`
-    : `github.com/${data.login}/${card.repo}`;
+  // Star counts only earn a slot once they say something.
+  if (repo && repo.stars >= MIN_STARS) out.push({ value: compact(repo.stars), label: "stars" });
+  if (repo && out.length < 3) out.push({ value: relative(repo.pushedAt, now), label: "last push" });
+  const foot = `github.com/${data.login}/${repo?.name ?? card.repo}`;
   return { stats: out.slice(0, 3), foot };
 }
 

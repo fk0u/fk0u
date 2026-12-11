@@ -236,23 +236,38 @@ function toActivity(e: RestEvent, login: string): ActivityItem | null {
   }
 }
 
-/** Collapses consecutive pushes to the same repo so the feed shows breadth, not noise. */
-function collapse(items: readonly ActivityItem[]): ActivityItem[] {
-  const out: ActivityItem[] = [];
+/**
+ * Groups repeated events (several merges or pushes to one repo) into one line with a count,
+ * so the feed shows breadth, not noise. Newest first.
+ */
+export function collapse(items: readonly ActivityItem[]): ActivityItem[] {
+  const groups = new Map<string, { item: ActivityItem; n: number }>();
   for (const item of items) {
-    const last = out.at(-1);
-    if (last && last.kind === "push" && item.kind === "push" && last.repo === item.repo) {
-      const a = /\d+/.exec(last.detail)?.[0];
-      const b = /\d+/.exec(item.detail)?.[0];
-      if (a !== undefined && b !== undefined) {
-        const n = Number(a) + Number(b);
-        out[out.length - 1] = { ...last, detail: `Pushed ${n} commit${n === 1 ? "" : "s"} to` };
-      }
-      continue;
+    const verb = item.detail.split(" ")[0] ?? "";
+    const key = item.kind === "release" ? `${item.kind}|${item.detail}|${item.repo}` : `${item.kind}|${verb}|${item.repo}`;
+    const g = groups.get(key);
+    if (!g) groups.set(key, { item, n: 1 });
+    else {
+      g.n += 1;
+      if (item.at > g.item.at) g.item = { ...g.item, at: item.at };
     }
-    out.push(item);
   }
-  return out;
+  return [...groups.values()]
+    .map(({ item, n }) => (n === 1 ? item : { ...item, detail: plural(item, n) }))
+    .sort((a, b) => (a.at < b.at ? 1 : a.at > b.at ? -1 : 0));
+}
+
+function plural(item: ActivityItem, n: number): string {
+  switch (item.kind) {
+    case "push":
+      return `Pushed ${n} times to`;
+    case "pr":
+      return `${item.detail.startsWith("Merged") ? "Merged" : "Opened"} ${n} PRs in`;
+    case "issue":
+      return `Opened ${n} issues in`;
+    default:
+      return item.detail;
+  }
 }
 
 interface RestRelease {

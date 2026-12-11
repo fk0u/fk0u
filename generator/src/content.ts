@@ -31,6 +31,8 @@ export interface OpenSourceCard {
   readonly tags: readonly string[];
   /** Show the release tag and total downloads from the release repo. */
   readonly withRelease?: boolean;
+  /** Fixed facts shown before live numbers, for repos whose story is not their star count. */
+  readonly metrics?: readonly { readonly value: string; readonly label: string }[];
 }
 
 export interface ClientCard {
@@ -90,6 +92,7 @@ export const PROJECTS: readonly ProjectCard[] = [
     badge: "OPEN SOURCE · HEALTH",
     blurb: ["Personal health record for hypertension on", "HL7 FHIR R4, offline-first, on-device ML."],
     tags: ["React 19", "TypeScript", "Dexie"],
+    metrics: [{ value: "FHIR R4", label: "HL7 standard" }],
   },
   {
     kind: "repo",
@@ -99,6 +102,10 @@ export const PROJECTS: readonly ProjectCard[] = [
     badge: "STACK 2026 · SEMIFINALIST",
     blurb: ["A class with no word from the lecturer becomes", "a 15-minute learning module. 48 students surveyed."],
     tags: ["Next.js", "TypeScript", "PWA"],
+    metrics: [
+      { value: "48", label: "students surveyed" },
+      { value: "9", label: "campuses" },
+    ],
   },
   {
     kind: "repo",
