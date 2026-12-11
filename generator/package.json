@@ -1,0 +1,18 @@
+{
+  "name": "fk0u-profile-cards",
+  "private": true,
+  "type": "module",
+  "description": "Generates the animated, data-backed SVG cards for github.com/fk0u.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "generate": "node src/main.ts --out ../cards",
+    "generate:fixture": "node src/main.ts --out preview --fixture fixtures/sample.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
