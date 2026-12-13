@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T04:23:21.618Z",
+  "generatedAt": "2026-12-13T21:29:37.945Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
-  "followers": 144,
+  "followers": 143,
   "publicRepos": 154,
   "totalStars": 239,
   "totalForks": 19,
   "contributions": {
-    "total": 4819,
-    "commits": 3508,
-    "pullRequests": 440,
+    "total": 4855,
+    "commits": 3542,
+    "pullRequests": 442,
     "issues": 244,
     "reviews": 5,
     "restricted": 550,
@@ -457,7 +457,7 @@
       {
         "date": "2026-03-12",
         "count": 23,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-03-13",
@@ -1147,7 +1147,7 @@
       {
         "date": "2026-07-28",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-07-29",
@@ -1232,7 +1232,7 @@
       {
         "date": "2026-08-14",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-08-15",
@@ -1277,7 +1277,7 @@
       {
         "date": "2026-08-23",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-08-24",
@@ -1307,7 +1307,7 @@
       {
         "date": "2026-08-29",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-08-30",
@@ -1327,7 +1327,7 @@
       {
         "date": "2026-09-02",
         "count": 23,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-09-03",
@@ -1362,7 +1362,7 @@
       {
         "date": "2026-09-09",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-09-10",
@@ -1392,12 +1392,12 @@
       {
         "date": "2026-09-15",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-09-16",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-09-17",
@@ -1442,7 +1442,7 @@
       {
         "date": "2026-09-25",
         "count": 22,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-09-26",
@@ -1512,7 +1512,7 @@
       {
         "date": "2026-10-09",
         "count": 46,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-10-10",
@@ -1557,7 +1557,7 @@
       {
         "date": "2026-10-18",
         "count": 64,
-        "level": 3
+        "level": 4
       },
       {
         "date": "2026-10-19",
@@ -1582,7 +1582,7 @@
       {
         "date": "2026-10-23",
         "count": 47,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-10-24",
@@ -1637,7 +1637,7 @@
       {
         "date": "2026-11-03",
         "count": 46,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-11-04",
@@ -1662,7 +1662,7 @@
       {
         "date": "2026-11-08",
         "count": 44,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-11-09",
@@ -1677,7 +1677,7 @@
       {
         "date": "2026-11-11",
         "count": 66,
-        "level": 3
+        "level": 4
       },
       {
         "date": "2026-11-12",
@@ -1697,7 +1697,7 @@
       {
         "date": "2026-11-15",
         "count": 47,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-11-16",
@@ -1727,7 +1727,7 @@
       {
         "date": "2026-11-21",
         "count": 44,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-11-22",
@@ -1777,7 +1777,7 @@
       {
         "date": "2026-12-01",
         "count": 69,
-        "level": 3
+        "level": 4
       },
       {
         "date": "2026-12-02",
@@ -1832,12 +1832,12 @@
       {
         "date": "2026-12-12",
         "count": 70,
-        "level": 3
+        "level": 4
       },
       {
         "date": "2026-12-13",
-        "count": 12,
-        "level": 1
+        "count": 48,
+        "level": 3
       }
     ]
   },
@@ -1894,7 +1894,7 @@
       "url": "https://github.com/fk0u/once-home",
       "stars": 211,
       "forks": 3,
-      "pushedAt": "2026-12-13T04:01:23Z",
+      "pushedAt": "2026-12-13T21:01:22Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1908,7 +1908,7 @@
       "url": "https://github.com/fk0u/fk0u",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-12T09:31:56Z",
+      "pushedAt": "2026-12-13T04:24:12Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4028,27 +4028,27 @@
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Merged 4 PRs in",
-      "at": "2026-12-12T18:08:14Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Opened 5 PRs in",
-      "at": "2026-12-12T17:58:01Z"
+      "detail": "Opened 3 PRs in",
+      "at": "2026-12-13T06:39:54Z"
     },
     {
       "kind": "push",
       "repo": "once-home",
-      "detail": "Pushed 13 times to",
-      "at": "2026-12-12T13:11:48Z"
+      "detail": "Pushed 23 times to",
+      "at": "2026-12-12T18:14:03Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged a PR in",
+      "at": "2026-12-12T18:08:14Z"
     }
   ],
   "release": {
     "repo": "once-home",
     "tag": "v4.0.6",
     "publishedAt": "2026-12-10T15:56:20Z",
-    "downloads": 4505,
+    "downloads": 4678,
     "releaseCount": 51
   }
 }
