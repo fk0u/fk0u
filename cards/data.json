@@ -1,54 +1,19 @@
 {
-  "generatedAt": "2026-12-12T09:31:46.112Z",
+  "generatedAt": "2026-12-13T04:23:21.618Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
   "followers": 144,
   "publicRepos": 154,
-  "totalStars": 238,
+  "totalStars": 239,
   "totalForks": 19,
   "contributions": {
-    "total": 4769,
-    "commits": 3466,
-    "pullRequests": 434,
+    "total": 4819,
+    "commits": 3508,
+    "pullRequests": 440,
     "issues": 244,
     "reviews": 5,
-    "restricted": 548,
+    "restricted": 550,
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-11",
-        "count": 4,
-        "level": 1
-      },
-      {
-        "date": "2025-12-12",
-        "count": 3,
-        "level": 1
-      },
-      {
-        "date": "2025-12-13",
-        "count": 2,
-        "level": 1
-      },
       {
         "date": "2025-12-14",
         "count": 0,
@@ -1866,13 +1831,18 @@
       },
       {
         "date": "2026-12-12",
-        "count": 32,
-        "level": 2
+        "count": 70,
+        "level": 3
+      },
+      {
+        "date": "2026-12-13",
+        "count": 12,
+        "level": 1
       }
     ]
   },
   "streak": {
-    "current": 20,
+    "current": 21,
     "longest": 50
   },
   "languages": [
@@ -1894,17 +1864,17 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 3501770
+      "bytes": 3520896
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "bytes": 2708242
+      "bytes": 2719001
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 1649505
+      "bytes": 1666223
     },
     {
       "name": "Dart",
@@ -1922,9 +1892,9 @@
       "name": "once-home",
       "description": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
       "url": "https://github.com/fk0u/once-home",
-      "stars": 210,
+      "stars": 211,
       "forks": 3,
-      "pushedAt": "2026-12-12T09:31:24Z",
+      "pushedAt": "2026-12-13T04:01:23Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1938,7 +1908,7 @@
       "url": "https://github.com/fk0u/fk0u",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-11T17:33:02Z",
+      "pushedAt": "2026-12-12T09:31:56Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4058,39 +4028,27 @@
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Merged 23 PRs in",
-      "at": "2026-12-12T06:50:09Z"
+      "detail": "Merged 4 PRs in",
+      "at": "2026-12-12T18:08:14Z"
     },
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Opened 23 PRs in",
-      "at": "2026-12-12T06:16:00Z"
-    },
-    {
-      "kind": "push",
-      "repo": "fk0u",
-      "detail": "Pushed to",
-      "at": "2026-12-11T17:30:53Z"
+      "detail": "Opened 5 PRs in",
+      "at": "2026-12-12T17:58:01Z"
     },
     {
       "kind": "push",
       "repo": "once-home",
-      "detail": "Pushed 26 times to",
-      "at": "2026-12-11T14:55:08Z"
-    },
-    {
-      "kind": "push",
-      "repo": "isms-galangan",
-      "detail": "Pushed 7 times to",
-      "at": "2026-12-09T10:30:29Z"
+      "detail": "Pushed 13 times to",
+      "at": "2026-12-12T13:11:48Z"
     }
   ],
   "release": {
     "repo": "once-home",
     "tag": "v4.0.6",
     "publishedAt": "2026-12-10T15:56:20Z",
-    "downloads": 4275,
+    "downloads": 4505,
     "releaseCount": 51
   }
 }
