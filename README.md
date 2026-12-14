@@ -29,16 +29,8 @@
 </a>
 
 <p>
-<a href="https://kousozo.tech"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/profile-light.svg" />
-  <img src="./cards/profile-dark.svg" width="49%" alt="My profile: Full-stack and mobile engineer from Samarinda, followers, public repos and stars" />
-</picture></a>
-<a href="https://kousozo.tech"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/messenger-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/messenger-light.svg" />
-  <img src="./cards/messenger-dark.svg" width="49%" alt="What I'm doing now: Alenkosa, Litexly, ONCE and UMKT" />
-</picture></a>
+<a href="https://kousozo.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/profile-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/profile-light.svg" /><img src="./cards/profile-dark.svg" width="49%" alt="My profile: Full-stack and mobile engineer from Samarinda, followers, public repos and stars" /></picture></a>
+<a href="https://kousozo.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/messenger-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/messenger-light.svg" /><img src="./cards/messenger-dark.svg" width="49%" alt="What I'm doing now: Alenkosa, Litexly, ONCE and UMKT" /></picture></a>
 </p>
 
 <picture>
@@ -48,42 +40,18 @@
 </picture>
 
 <p>
-<a href="https://github.com/fk0u/once-home"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/project-once-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/project-once-light.svg" />
-  <img src="./cards/project-once-dark.svg" width="49%" alt="ONCE: open-source live-TV launcher on 7 platforms, latest release and downloads" />
-</picture></a>
-<a href="https://kousozo.tech"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/project-istana-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/project-istana-light.svg" />
-  <img src="./cards/project-istana-dark.svg" width="49%" alt="Istana Laundry ERP: client system for a 5-branch laundry, 8 roles" />
-</picture></a>
+<a href="https://github.com/fk0u/once-home"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-once-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/project-once-light.svg" /><img src="./cards/project-once-dark.svg" width="49%" alt="ONCE: open-source live-TV launcher on 7 platforms, latest release and downloads" /></picture></a>
+<a href="https://kousozo.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-istana-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/project-istana-light.svg" /><img src="./cards/project-istana-dark.svg" width="49%" alt="Istana Laundry ERP: client system for a 5-branch laundry, 8 roles" /></picture></a>
 </p>
 
 <p>
-<a href="https://kousozo.tech"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/project-isms-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/project-isms-light.svg" />
-  <img src="./cards/project-isms-dark.svg" width="49%" alt="ISMS Galangan: shipyard management system, 14 roles, 5 stages" />
-</picture></a>
-<a href="https://github.com/fk0u/AortaLink"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/project-aortalink-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/project-aortalink-light.svg" />
-  <img src="./cards/project-aortalink-dark.svg" width="49%" alt="AortaLink: personal health record for hypertension on HL7 FHIR R4" />
-</picture></a>
+<a href="https://kousozo.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-isms-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/project-isms-light.svg" /><img src="./cards/project-isms-dark.svg" width="49%" alt="ISMS Galangan: shipyard management system, 14 roles, 5 stages" /></picture></a>
+<a href="https://github.com/fk0u/AortaLink"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-aortalink-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/project-aortalink-light.svg" /><img src="./cards/project-aortalink-dark.svg" width="49%" alt="AortaLink: personal health record for hypertension on HL7 FHIR R4" /></picture></a>
 </p>
 
 <p>
-<a href="https://github.com/fk0u/classpause"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/project-classpause-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/project-classpause-light.svg" />
-  <img src="./cards/project-classpause-dark.svg" width="49%" alt="ClassPause: STACK 2026 semifinalist, 15-minute learning modules" />
-</picture></a>
-<a href="https://github.com/fk0u/ruas"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/project-ruas-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/project-ruas-light.svg" />
-  <img src="./cards/project-ruas-dark.svg" width="49%" alt="Ruas: code knowledge graph for AI coding agents" />
-</picture></a>
+<a href="https://github.com/fk0u/classpause"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-classpause-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/project-classpause-light.svg" /><img src="./cards/project-classpause-dark.svg" width="49%" alt="ClassPause: STACK 2026 semifinalist, 15-minute learning modules" /></picture></a>
+<a href="https://github.com/fk0u/ruas"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-ruas-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/project-ruas-light.svg" /><img src="./cards/project-ruas-dark.svg" width="49%" alt="Ruas: code knowledge graph for AI coding agents" /></picture></a>
 </p>
 
 <details>
@@ -106,16 +74,8 @@
 </details>
 
 <p>
-<a href="https://kousozo.tech/cv"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/awards-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/awards-light.svg" />
-  <img src="./cards/awards-dark.svg" width="49%" alt="Hall of Fame: awards from 2024 to 2026 and 60+ certifications" />
-</picture></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/toolbox-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/toolbox-light.svg" />
-  <img src="./cards/toolbox-dark.svg" width="49%" alt="Toolbox: live language mix from my public repos and the tools I build with" />
-</picture>
+<a href="https://kousozo.tech/cv"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/awards-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/awards-light.svg" /><img src="./cards/awards-dark.svg" width="49%" alt="Hall of Fame: awards from 2024 to 2026 and 60+ certifications" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/toolbox-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./cards/toolbox-light.svg" /><img src="./cards/toolbox-dark.svg" width="49%" alt="Toolbox: live language mix from my public repos and the tools I build with" /></picture>
 </p>
 
 <a href="mailto:hello@kousozo.tech">
