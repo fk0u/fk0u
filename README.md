@@ -1,8 +1,8 @@
 <a href="https://kousozo.tech">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/hero-light.svg" />
-  <img src="./cards/hero-dark.svg" width="100%" alt="Kou: Al-Ghani Desta Setyawan, Full-Stack Software Engineer, UI/UX Designer and Creative Tech Lead. Live GitHub numbers." />
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/masthead-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/masthead-light.svg" />
+  <img src="./cards/masthead-dark.svg" width="100%" alt="kou. Al-Ghani Desta Setyawan, Full-Stack Software Engineer, UI/UX Designer and Creative Tech Lead, based in Samarinda, Indonesia" />
 </picture>
 </a>
 
@@ -14,36 +14,42 @@
   <a href="https://www.instagram.com/kou.sozo">Instagram</a>
 </p>
 
-I'm **Ghani** (Kou), a full-stack and mobile engineer from Samarinda, Indonesia. I build software that real businesses run on, and I own the whole path: requirements, UI/UX in Figma, frontend, backend, database and deployment, then I look after it in production.
-
-About **50 client projects** shipped since I started freelancing. Two business systems I built run in production every day, and **ONCE**, my open-source live-TV platform, runs on seven platforms.
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/stats-light.svg" />
-  <img src="./cards/stats-dark.svg" width="100%" alt="Live GitHub numbers: contributions, current streak, stars, public repos and ONCE downloads" />
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/ticker-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/ticker-light.svg" />
+  <img src="./cards/ticker-dark.svg" width="100%" alt="Kou Index: live numbers with weekly change, contributions this week, ONCE downloads, stars and followers" />
 </picture>
 
+<a href="https://github.com/fk0u/once-home">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/contributions-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/contributions-light.svg" />
-  <img src="./cards/contributions-dark.svg" width="100%" alt="Contribution graph for the last 12 months" />
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/today-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/today-light.svg" />
+  <img src="./cards/today-dark.svg" width="100%" alt="Today on Kou: the latest ONCE release and top stories from my recent GitHub activity" />
 </picture>
+</a>
 
 <p>
+<a href="https://kousozo.tech">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/languages-light.svg" />
-  <img src="./cards/languages-dark.svg" width="49%" alt="Most used languages across public repositories" />
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/profile-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/profile-light.svg" />
+  <img src="./cards/profile-dark.svg" width="49%" alt="My profile: Full-stack and mobile engineer from Samarinda, followers, public repos and stars" />
 </picture>
+</a>
+<a href="https://kousozo.tech">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/activity-light.svg" />
-  <img src="./cards/activity-dark.svg" width="49%" alt="Live feed of recent public GitHub activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/messenger-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/messenger-light.svg" />
+  <img src="./cards/messenger-dark.svg" width="49%" alt="What I'm doing now: Alenkosa, Litexly, ONCE and UMKT" />
 </picture>
+</a>
 </p>
 
-## Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/calendar-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/calendar-light.svg" />
+  <img src="./cards/calendar-dark.svg" width="100%" alt="Activity calendar for the last 12 months with streaks" />
+</picture>
 
 <p>
 <a href="https://github.com/fk0u/once-home">
@@ -61,6 +67,7 @@ About **50 client projects** shipped since I started freelancing. Two business s
 </picture>
 </a>
 </p>
+
 <p>
 <a href="https://kousozo.tech">
 <picture>
@@ -77,6 +84,7 @@ About **50 client projects** shipped since I started freelancing. Two business s
 </picture>
 </a>
 </p>
+
 <p>
 <a href="https://github.com/fk0u/classpause">
 <picture>
@@ -113,46 +121,41 @@ About **50 client projects** shipped since I started freelancing. Two business s
 
 </details>
 
-## Toolkit
-
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,laravel,php,nodejs,bun&theme=dark" alt="TypeScript, JavaScript, Next.js, React, Tailwind CSS, Laravel, PHP, Node.js, Bun" /><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,go,python,rust,tauri&theme=dark" alt="Flutter, Dart, Kotlin, Java, Go, Python, Rust, Tauri" /><br/>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,mongodb,firebase,docker,vercel,aws,githubactions,figma&theme=dark" alt="Supabase, PostgreSQL, MySQL, MongoDB, Firebase, Docker, Vercel, AWS, GitHub Actions, Figma" />
+<a href="https://kousozo.tech/cv">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/awards-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/awards-light.svg" />
+  <img src="./cards/awards-dark.svg" width="49%" alt="Hall of Fame: awards from 2024 to 2026 and 60+ certifications" />
+</picture>
+</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/toolbox-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/toolbox-light.svg" />
+  <img src="./cards/toolbox-dark.svg" width="49%" alt="Toolbox: live language mix from my public repos and the tools I build with" />
+</picture>
 </p>
 
-Design is half the job for me: design systems, prototyping, motion and interaction. AI tools (Claude Code, Gemini API) are part of my daily workflow; the decisions and the quality bar stay mine.
+<a href="mailto:hello@kousozo.tech">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/hire-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/hire-light.svg" />
+  <img src="./cards/hire-dark.svg" width="100%" alt="Hire Kou: written quote, 50% deposit, design sign-off, preview link, handover with a 30-day bug warranty. hello@kousozo.tech" />
+</picture>
+</a>
 
-## Recognition
+<a href="https://kousozo.tech">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/footer-light.svg" />
+  <img src="./cards/footer-dark.svg" width="100%" alt="Numbers on this page sync from GitHub every 6 hours" />
+</picture>
+</a>
 
-| Year | |
-|:-:|---|
-| 2026 | Finalist, LKS Web Technology, East Kalimantan (provincial) |
-| 2026 | 2nd place, university web competition, Masta Maba UMKT (Nyala) |
-| 2026 | Semifinalist and team lead, STACK 2026 national hackathon, GDGoC ITB (ClassPause) |
-| 2025 | 2nd place, LKS Web Technologies, Samarinda city |
-| 2025 | Internship score 100/100, PT Duta Meta Graha |
-| 2024 | 2nd place, Creative Content Competition, Bank Indonesia East Kalimantan |
-| 2024 | 1st place, Web Design, Classmeet SenTech in Borneo (school level) |
-| 2024 | National top 200 finalist, Ruangguru Science Competition (Biology) |
+<p align="center"><sub>Every panel above is an SVG drawn by <a href="./generator">./generator</a> from live GitHub data, refreshed every 6 hours.</sub></p>
 
-**60+ certifications**, including BNSP Junior Programmer, Dicoding Industry Certificate (rated Highly Competent), AWS Academy Graduate, Anthropic Claude Code 101, IBM SkillsBuild Generative AI for Software Development, and HackerRank Frontend Developer (React) and Software Engineer. English: TOEIC 600.
-
-## Working with me
-
-Taking on websites, business systems and mobile apps. Every project runs the same way:
-
-**written quote** (scope, cost, schedule) → **50% deposit** → **design sign-off in Figma** → **preview link while I build** → **handover with a 30-day bug warranty**.
-
-Write to **[hello@kousozo.tech](mailto:hello@kousozo.tech)** or see the full portfolio at **[kousozo.tech](https://kousozo.tech)**.
-
----
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/kou-symbol-dark.svg" />
-    <img src="./assets/kou-symbol-light.svg" width="28" alt="Kou" />
-  </picture>
-  <br/>
-  <sub>Numbers on this page sync from the GitHub API every 6 hours. Cards are generated by <a href="./generator">./generator</a>.</sub>
-</p>
+<details>
+<summary><sub>psst</sub></summary>
+<br/>
+<sub>This page hides a few things. Wait for the search box to ask the last question. Watch the little TV until it lands on channel 404. Find the sparkle on the calendar. And if you're still here after a minute, look at the very bottom.</sub>
+</details>

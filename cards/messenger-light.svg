@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="350" viewBox="0 0 490 350" role="img" aria-labelledby="msg-light-t-3 msg-light-d-4" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title id="msg-light-t-3">What Ghani is doing now</title>
+<desc id="msg-light-d-4">Work: Alenkosa, Software Engineer, client systems. Ventures: Litexly, Founder, formerly Kiloux Digital Agency. Open source: ONCE, Creator and lead maintainer. Campus: UMKT, CSE student, international class</desc>
+<style>@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}@keyframes fadeIn{from{opacity:0}}@keyframes growX{from{transform:scaleX(0)}}@keyframes growY{from{transform:scaleY(0)}}@keyframes pop{from{opacity:0;transform:scale(.2)}}@keyframes pulse{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes slideIn{from{opacity:0;transform:translateX(-26px)}}.fu{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both}.fi{animation:fadeIn .9s ease-out both}.gx{transform-box:fill-box;transform-origin:left center;animation:growX 1.1s cubic-bezier(.16,1,.3,1) both}.gy{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.16,1,.3,1) both}.pp{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}.od{animation-duration:1.6s;animation-timing-function:cubic-bezier(.16,1,.3,1);animation-fill-mode:both}@keyframes type{0%,60%,100%{opacity:.25}30%{opacity:1}}@keyframes msgA{0%,44%{opacity:1}46%,84%{opacity:0}86%,100%{opacity:1}}@keyframes msgB{0%,44%{opacity:0;transform:translateY(6px)}47%,84%{opacity:1;transform:translateY(0)}86%,100%{opacity:0}}@keyframes msgDots{0%,20%{opacity:0}22%,44%{opacity:1}46%,100%{opacity:0}}@keyframes shine{0%{transform:translateX(0)}100%{transform:translateX(890px)}}.shine{animation:shine 1.6s cubic-bezier(.4,0,.2,1) both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6d55c7"/>
+    <stop offset="1" stop-color="#5642a8"/>
+  </linearGradient>
+  <linearGradient id="mhead" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6f3fd"/>
+    <stop offset="1" stop-color="#ece7f9"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="lime" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dcefae"/>
+    <stop offset="1" stop-color="#bfdc7c"/>
+  </linearGradient>
+  <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#3b3360" flood-opacity="0.06"/>
+  </filter>
+</defs>
+
+<g class="fu" style="animation-delay:0.00s">
+<rect x="4" y="4" width="482" height="342" rx="12" fill="#ffffff" stroke="#e3e1ec" filter="url(#sh)"/>
+<clipPath id="msg-light-mod-1"><rect x="4" y="4" width="482" height="342" rx="12"/></clipPath>
+<g clip-path="url(#msg-light-mod-1)">
+  <rect x="4" y="4" width="482" height="38" fill="url(#mhead)"/>
+  <rect x="4" y="4" width="482" height="3" fill="#6d55c7" fill-opacity=".85"/>
+  <path d="M4 41.5H486" stroke="#e3e1ec"/>
+</g>
+<clipPath id="msg-light-clip-2"><rect x="4" y="4" width="482" height="38" rx="12"/></clipPath><g clip-path="url(#msg-light-clip-2)"><g transform="skewX(-20)"><rect class="shine" style="animation-delay:0.40s" x="-296" y="4" width="140" height="38" fill="url(#sweep)" transform="translate(882 0)"/></g></g>
+<g transform="translate(18 13)"><path d="M3 3.5h14a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H8l-4 3.5v-3.5H3A1.5 1.5 0 0 1 1.5 13V5A1.5 1.5 0 0 1 3 3.5Z" fill="#6d55c7"/></g>
+<text x="46" y="28.5" font-size="15" font-weight="700" fill="#4a3a96">Kou Messenger</text>
+<text x="470" y="28" text-anchor="end" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" fill="#837aa8">4 things on the go</text>
+</g>
+<g class="fi" style="animation-delay:0.30s">
+<rect x="16" y="54" width="458" height="40" rx="10" fill="#f8f7fb" stroke="#e3e1ec"/>
+<circle cx="36" cy="74" r="6" fill="#2f8a4e"/><circle class="pl" cx="36" cy="74" r="6" fill="#2f8a4e"/>
+<g style="animation:msgA 14s linear 2s infinite"><text x="52" y="79" font-size="14" fill="#26233a"><tspan font-weight="700">Ghani</tspan> is online · open for freelance work</text></g>
+<g opacity="0" style="animation:msgB 14s linear 2s infinite"><text x="52" y="79" font-size="14" fill="#26233a"><tspan font-weight="700">Ghani:</tspan> psst, the TV up there has a secret channel</text></g>
+<g style="animation:msgDots 14s linear 2s infinite"><circle cx="434" cy="74" r="3.2" fill="#6d55c7" style="animation:type 1.2s ease-in-out 0.0s infinite"/><circle cx="444" cy="74" r="3.2" fill="#6d55c7" style="animation:type 1.2s ease-in-out 0.2s infinite"/><circle cx="454" cy="74" r="3.2" fill="#6d55c7" style="animation:type 1.2s ease-in-out 0.4s infinite"/></g>
+</g>
+<g class="fu" style="animation-delay:0.50s">
+
+<rect x="24" y="112" width="32" height="32" rx="9" fill="#6d55c7"/>
+<text x="40" y="133" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">AL</text>
+<circle cx="54" cy="142" r="5" fill="#ffffff"/><circle cx="54" cy="142" r="3.4" fill="#2f8a4e"/>
+<text x="68" y="126" font-size="14.5" font-weight="700" fill="#3b4fc4">Alenkosa</text>
+<text x="68" y="143" font-size="12.5" fill="#625e78">Software Engineer, client systems</text>
+<rect x="378" y="117" width="88" height="20" rx="10" fill="none" stroke="#e3e1ec"/>
+<text x="422" y="131" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" fill="#a19db3">Work</text>
+</g><g class="fu" style="animation-delay:0.60s">
+<path d="M64 160H466" stroke="#e3e1ec"/>
+<rect x="24" y="168" width="32" height="32" rx="9" fill="#5642a8"/>
+<text x="40" y="189" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">LI</text>
+<circle cx="54" cy="198" r="5" fill="#ffffff"/><circle cx="54" cy="198" r="3.4" fill="#2f8a4e"/>
+<text x="68" y="182" font-size="14.5" font-weight="700" fill="#3b4fc4">Litexly</text>
+<text x="68" y="199" font-size="12.5" fill="#625e78">Founder, formerly Kiloux Digital Agency</text>
+<rect x="378" y="173" width="88" height="20" rx="10" fill="none" stroke="#e3e1ec"/>
+<text x="422" y="187" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" fill="#a19db3">Ventures</text>
+</g><g class="fu" style="animation-delay:0.70s">
+<path d="M64 216H466" stroke="#e3e1ec"/>
+<rect x="24" y="224" width="32" height="32" rx="9" fill="#6d55c7"/>
+<text x="40" y="245" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">ON</text>
+<circle cx="54" cy="254" r="5" fill="#ffffff"/><circle cx="54" cy="254" r="3.4" fill="#2f8a4e"/>
+<text x="68" y="238" font-size="14.5" font-weight="700" fill="#3b4fc4">ONCE</text>
+<text x="68" y="255" font-size="12.5" fill="#625e78">Creator and lead maintainer</text>
+<rect x="378" y="229" width="88" height="20" rx="10" fill="none" stroke="#e3e1ec"/>
+<text x="422" y="243" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" fill="#a19db3">Open source</text>
+</g><g class="fu" style="animation-delay:0.80s">
+<path d="M64 272H466" stroke="#e3e1ec"/>
+<rect x="24" y="280" width="32" height="32" rx="9" fill="#5642a8"/>
+<text x="40" y="301" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">UM</text>
+<circle cx="54" cy="310" r="5" fill="#ffffff"/><circle cx="54" cy="310" r="3.4" fill="#2f8a4e"/>
+<text x="68" y="294" font-size="14.5" font-weight="700" fill="#3b4fc4">UMKT</text>
+<text x="68" y="311" font-size="12.5" fill="#625e78">CSE student, international class</text>
+<rect x="378" y="285" width="88" height="20" rx="10" fill="none" stroke="#e3e1ec"/>
+<text x="422" y="299" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" fill="#a19db3">Campus</text>
+</g>
+</svg>

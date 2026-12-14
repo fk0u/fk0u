@@ -359,5 +359,6 @@ export async function fetchProfile(o: FetchOptions): Promise<ProfileData> {
     repos: repos.map(toRepo),
     activity,
     release,
+    weather: null,
   };
 }

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="450" viewBox="0 0 490 450" role="img" aria-labelledby="aw-dark-t-3 aw-dark-d-4" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title id="aw-dark-t-3">Hall of Fame</title>
+<desc id="aw-dark-d-4">2026: Finalist, LKS Web Technology, East Kalimantan, provincial. 2026: 2nd place, university web competition, Masta Maba UMKT, with Nyala. 2026: Semifinalist and team lead, STACK 2026, National hackathon, GDGoC ITB. 2025: 2nd place, LKS Web Technologies, Samarinda city. 2025: Internship score 100/100, PT Duta Meta Graha. 2024: 2nd place, Creative Content Competition, Bank Indonesia East Kalimantan. 2024: 1st place, Web Design, Classmeet SenTech in Borneo. 2024: National top 200, Ruangguru Science, Biology. 60+ certifications, incl. BNSP Junior Programmer and AWS Academy · TOEIC 600.</desc>
+<style>@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}@keyframes fadeIn{from{opacity:0}}@keyframes growX{from{transform:scaleX(0)}}@keyframes growY{from{transform:scaleY(0)}}@keyframes pop{from{opacity:0;transform:scale(.2)}}@keyframes pulse{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes slideIn{from{opacity:0;transform:translateX(-26px)}}.fu{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both}.fi{animation:fadeIn .9s ease-out both}.gx{transform-box:fill-box;transform-origin:left center;animation:growX 1.1s cubic-bezier(.16,1,.3,1) both}.gy{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.16,1,.3,1) both}.pp{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}.od{animation-duration:1.6s;animation-timing-function:cubic-bezier(.16,1,.3,1);animation-fill-mode:both}@keyframes flip{0%,86%{transform:scaleX(1)}90%{transform:scaleX(.08)}94%,100%{transform:scaleX(1)}}@keyframes shine{0%{transform:translateX(0)}100%{transform:translateX(890px)}}.shine{animation:shine 1.6s cubic-bezier(.4,0,.2,1) both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9a87e6"/>
+    <stop offset="1" stop-color="#6f5cc0"/>
+  </linearGradient>
+  <linearGradient id="mhead" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#232031"/>
+    <stop offset="1" stop-color="#1d1a29"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".1"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="lime" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#cfe39b"/>
+    <stop offset="1" stop-color="#aac76c"/>
+  </linearGradient>
+  <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.35"/>
+  </filter>
+</defs>
+
+<g class="fu" style="animation-delay:0.00s">
+<rect x="4" y="4" width="482" height="442" rx="12" fill="#17161f" stroke="#2a2737" filter="url(#sh)"/>
+<clipPath id="aw-dark-mod-1"><rect x="4" y="4" width="482" height="442" rx="12"/></clipPath>
+<g clip-path="url(#aw-dark-mod-1)">
+  <rect x="4" y="4" width="482" height="38" fill="url(#mhead)"/>
+  <rect x="4" y="4" width="482" height="3" fill="#9a87e6" fill-opacity=".85"/>
+  <path d="M4 41.5H486" stroke="#2a2737"/>
+</g>
+<clipPath id="aw-dark-clip-2"><rect x="4" y="4" width="482" height="38" rx="12"/></clipPath><g clip-path="url(#aw-dark-clip-2)"><g transform="skewX(-20)"><rect class="shine" style="animation-delay:0.40s" x="-296" y="4" width="140" height="38" fill="url(#sweep)" transform="translate(882 0)"/></g></g>
+<g transform="translate(18 13)"><path d="M6 2.5h8v5a4 4 0 0 1-8 0Z" fill="#9a87e6"/><path d="M6 4H3v1.5A3 3 0 0 0 6 8.5M14 4h3v1.5a3 3 0 0 1-3 3" stroke="#9a87e6" stroke-width="1.6" fill="none"/><path d="M8.5 11.5h3v3h-3ZM6 15h8v2.5H6Z" fill="#9a87e6"/></g>
+<text x="46" y="28.5" font-size="15" font-weight="700" fill="#d6ccff">Hall of Fame</text>
+<text x="470" y="28" text-anchor="end" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" fill="#8f88ad">awards</text>
+</g>
+<path d="M56 56V362" stroke="#2a2737" stroke-dasharray="2 4"/>
+<g class="fu" style="animation-delay:0.35s">
+<text x="24" y="76" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#9a87e6">2026</text>
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.00s infinite"><path d="M74 75l-4 10 4-2 3 3 3-9M86 75l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="71" r="10" fill="#9a87e6"/><circle cx="80" cy="71" r="10" fill="url(#gloss)"/>
+<text x="80" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">F</text></g>
+<text x="100" y="70" font-size="13.5" font-weight="700" fill="#e9e6f3">Finalist, LKS Web Technology</text>
+<text x="100" y="86" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">East Kalimantan, provincial</text>
+</g><g class="fu" style="animation-delay:0.42s">
+
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.16s infinite"><path d="M74 113l-4 10 4-2 3 3 3-9M86 113l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="109" r="10" fill="#aeb4c3"/><circle cx="80" cy="109" r="10" fill="url(#gloss)"/>
+<text x="80" y="113" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2</text></g>
+<text x="100" y="108" font-size="13.5" font-weight="700" fill="#e9e6f3">2nd place, university web competition</text>
+<text x="100" y="124" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">Masta Maba UMKT, with Nyala</text>
+</g><g class="fu" style="animation-delay:0.49s">
+
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.32s infinite"><path d="M74 151l-4 10 4-2 3 3 3-9M86 151l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="147" r="10" fill="#9a87e6"/><circle cx="80" cy="147" r="10" fill="url(#gloss)"/>
+<text x="80" y="151" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">F</text></g>
+<text x="100" y="146" font-size="13.5" font-weight="700" fill="#e9e6f3">Semifinalist and team lead, STACK 2026</text>
+<text x="100" y="162" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">National hackathon, GDGoC ITB</text>
+</g><g class="fu" style="animation-delay:0.56s">
+<text x="24" y="190" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#9a87e6">2025</text>
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.48s infinite"><path d="M74 189l-4 10 4-2 3 3 3-9M86 189l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="185" r="10" fill="#aeb4c3"/><circle cx="80" cy="185" r="10" fill="url(#gloss)"/>
+<text x="80" y="189" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2</text></g>
+<text x="100" y="184" font-size="13.5" font-weight="700" fill="#e9e6f3">2nd place, LKS Web Technologies</text>
+<text x="100" y="200" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">Samarinda city</text>
+</g><g class="fu" style="animation-delay:0.63s">
+
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.64s infinite"><g transform="translate(70 213)"><path d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7L10 14.8l-5.1 2.7 1-5.7-4.1-4 5.7-.8Z" fill="#dcb55a"/></g></g>
+<text x="100" y="222" font-size="13.5" font-weight="700" fill="#e9e6f3">Internship score 100/100</text>
+<text x="100" y="238" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">PT Duta Meta Graha</text>
+</g><g class="fu" style="animation-delay:0.70s">
+<text x="24" y="266" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" fill="#9a87e6">2024</text>
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.80s infinite"><path d="M74 265l-4 10 4-2 3 3 3-9M86 265l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="261" r="10" fill="#aeb4c3"/><circle cx="80" cy="261" r="10" fill="url(#gloss)"/>
+<text x="80" y="265" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">2</text></g>
+<text x="100" y="260" font-size="13.5" font-weight="700" fill="#e9e6f3">2nd place, Creative Content Competition</text>
+<text x="100" y="276" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">Bank Indonesia East Kalimantan</text>
+</g><g class="fu" style="animation-delay:0.77s">
+
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 3.96s infinite"><path d="M74 303l-4 10 4-2 3 3 3-9M86 303l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="299" r="10" fill="#dcb55a"/><circle cx="80" cy="299" r="10" fill="url(#gloss)"/>
+<text x="80" y="303" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">1</text></g>
+<text x="100" y="298" font-size="13.5" font-weight="700" fill="#e9e6f3">1st place, Web Design</text>
+<text x="100" y="314" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">Classmeet SenTech in Borneo</text>
+</g><g class="fu" style="animation-delay:0.84s">
+
+<g style="transform-box:fill-box;transform-origin:center;animation:flip 10s ease-in-out 4.12s infinite"><path d="M74 341l-4 10 4-2 3 3 3-9M86 341l4 10-4-2-3 3-3-9" fill="#6f5cc0" opacity=".8"/>
+<circle cx="80" cy="337" r="10" fill="#9a87e6"/><circle cx="80" cy="337" r="10" fill="url(#gloss)"/>
+<text x="80" y="341" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">F</text></g>
+<text x="100" y="336" font-size="13.5" font-weight="700" fill="#e9e6f3">National top 200, Ruangguru Science</text>
+<text x="100" y="352" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a29db8">Biology</text>
+</g>
+<g class="fi" style="animation-delay:1.00s">
+<rect x="16" y="372" width="458" height="52" rx="10" fill="#1d1b27" stroke="#2a2737"/>
+<g transform="translate(26 381) scale(.8)"><path d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7L10 14.8l-5.1 2.7 1-5.7-4.1-4 5.7-.8Z" fill="#9a87e6"/></g>
+<text x="50" y="394" font-size="12.5" fill="#e9e6f3">60+ certifications, incl. BNSP Junior Programmer and AWS</text><text x="50" y="411" font-size="12.5" fill="#e9e6f3">Academy · TOEIC 600</text>
+</g>
+</svg>

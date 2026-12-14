@@ -1,14 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="236" viewBox="0 0 490 236" role="img" aria-labelledby="p-istana-light-t-1 p-istana-light-d-2" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-<title id="p-istana-light-t-1">Istana Laundry ERP</title>
-<desc id="p-istana-light-d-2">POS, production, inventory, payroll, CRM and double-entry accounting for a 5-branch laundry. 5 branches, 8 roles, 3,600+ customers migrated</desc>
-<style>@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}@keyframes fadeIn{from{opacity:0}}@keyframes growX{from{transform:scaleX(0)}}@keyframes growY{from{transform:scaleY(0)}}@keyframes pop{from{opacity:0;transform:scale(.2)}}@keyframes pulse{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes slideIn{from{opacity:0;transform:translateX(-26px)}}.fu{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both}.fi{animation:fadeIn .9s ease-out both}.gx{transform-box:fill-box;transform-origin:left center;animation:growX 1.1s cubic-bezier(.16,1,.3,1) both}.gy{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.16,1,.3,1) both}.pp{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}.od{animation-duration:1.6s;animation-timing-function:cubic-bezier(.16,1,.3,1);animation-fill-mode:both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x=".5" y=".5" width="489" height="235" rx="16" fill="#edf1ec" stroke="#d5ddd4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="250" viewBox="0 0 490 250" role="img" aria-labelledby="p-istana-light-t-2 p-istana-light-d-3" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title id="p-istana-light-t-2">Istana Laundry ERP</title>
+<desc id="p-istana-light-d-3">Client work › Alenkosa. POS, production, inventory, payroll, CRM and double-entry accounting for a 5-branch laundry. 5 branches, 8 roles, 3,600+ customers moved. Private client system, running in production</desc>
+<style>@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}@keyframes fadeIn{from{opacity:0}}@keyframes growX{from{transform:scaleX(0)}}@keyframes growY{from{transform:scaleY(0)}}@keyframes pop{from{opacity:0;transform:scale(.2)}}@keyframes pulse{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes slideIn{from{opacity:0;transform:translateX(-26px)}}.fu{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both}.fi{animation:fadeIn .9s ease-out both}.gx{transform-box:fill-box;transform-origin:left center;animation:growX 1.1s cubic-bezier(.16,1,.3,1) both}.gy{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.16,1,.3,1) both}.pp{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}.od{animation-duration:1.6s;animation-timing-function:cubic-bezier(.16,1,.3,1);animation-fill-mode:both}@keyframes sheen742{0%{transform:translateX(0)}22%,100%{transform:translateX(742px)}}@keyframes shine{0%{transform:translateX(0)}100%{transform:translateX(890px)}}.shine{animation:shine 1.6s cubic-bezier(.4,0,.2,1) both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6d55c7"/>
+    <stop offset="1" stop-color="#5642a8"/>
+  </linearGradient>
+  <linearGradient id="mhead" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6f3fd"/>
+    <stop offset="1" stop-color="#ece7f9"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="lime" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dcefae"/>
+    <stop offset="1" stop-color="#bfdc7c"/>
+  </linearGradient>
+  <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#3b3360" flood-opacity="0.06"/>
+  </filter>
+</defs>
 
-<rect class="gx" style="animation-delay:0.10s;transform-origin:left center" x="32" y="0" width="40" height="3" rx="1.5" fill="#7fa61a"/>
-<text x="32" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.6" fill="#5b665e" >CLIENT · ALENKOSA · LIVE</text>
-<text class="fu" style="animation-delay:0.15s" x="32" y="72" font-size="24" font-weight="700" fill="#0d120f">Istana Laundry ERP</text>
-<g class="fu" style="animation-delay:0.30s" font-size="14" fill="#5b665e"><text x="32" y="98">POS, production, inventory, payroll, CRM and</text><text x="32" y="117">double-entry accounting for a 5-branch laundry.</text></g>
-<g class="fu" style="animation-delay:0.55s"><text x="32" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="600" fill="#0d120f">5</text><text x="32" y="168" font-size="12" fill="#5b665e">branches</text></g><g class="fu" style="animation-delay:0.63s"><text x="174" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="600" fill="#0d120f">8</text><text x="174" y="168" font-size="12" fill="#5b665e">roles</text></g><g class="fu" style="animation-delay:0.71s"><text x="316" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="600" fill="#0d120f">3,600+</text><text x="316" y="168" font-size="12" fill="#5b665e">customers migrated</text></g>
-<text class="fi" style="animation-delay:0.90s" x="32" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#9aa69d">Private client system · in production</text>
-<g class="fi" style="animation-delay:0.90s"><rect x="32.0" y="184" width="64.2" height="20" rx="10" fill="none" stroke="#d5ddd4"/><text x="64.1" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b665e">Laravel</text></g><g class="fi" style="animation-delay:0.90s"><rect x="102.2" y="184" width="51.0" height="20" rx="10" fill="none" stroke="#d5ddd4"/><text x="127.7" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b665e">MySQL</text></g><g class="fi" style="animation-delay:0.90s"><rect x="159.2" y="184" width="57.6" height="20" rx="10" fill="none" stroke="#d5ddd4"/><text x="188.0" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b665e">Docker</text></g>
+<g class="fu"><rect x="4" y="4" width="482" height="242" rx="12" fill="#ffffff" stroke="#e3e1ec" filter="url(#sh)"/>
+<rect x="4" y="4" width="5" height="242" rx="2.5" fill="url(#head)"/></g>
+<g class="fi" style="animation-delay:0.15s"><g transform="translate(22 20) scale(.72)"><path d="M2 5a1.5 1.5 0 0 1 1.5-1.5h4l2 2h7A1.5 1.5 0 0 1 18 7v8.5A1.5 1.5 0 0 1 16.5 17h-13A1.5 1.5 0 0 1 2 15.5Z" fill="#6d55c7"/></g>
+<text x="42" y="33" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" fill="#625e78">Client work › Alenkosa</text></g>
+<g class="fu" style="animation-delay:0.25s">
+<text x="24" y="74" font-size="22" font-weight="800" fill="#3b4fc4">Istana Laundry ERP</text>
+<path d="M24 79H239.1" stroke="#3b4fc4" stroke-width="1.5" class="gx" style="animation-delay:0.70s"/>
+<rect x="251.08027200000004" y="58" width="41" height="18" rx="9" fill="url(#lime)" stroke="none"/><text x="271.58027200000004" y="70.5" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".4" fill="#2c3a12">LIVE</text>
+</g>
+<circle cx="304.08027200000004" cy="67" r="4" fill="#2f8a4e"/><circle class="pl" cx="304.08027200000004" cy="67" r="4" fill="#2f8a4e"/><text x="314.08027200000004" y="71" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" fill="#2f8a4e">running</text>
+<g class="fu" style="animation-delay:0.35s" font-size="14" fill="#625e78"><text x="24" y="103">POS, production, inventory, payroll, CRM and</text><text x="24" y="122">double-entry accounting for a 5-branch laundry.</text></g>
+<rect x="24" y="136" width="442" height="50" rx="9" fill="#f8f7fb"/>
+<g class="fu" style="animation-delay:0.50s">
+<text x="36" y="158" font-size="19" font-weight="800" fill="#26233a">5</text>
+<text x="36" y="175" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a19db3">branches</text>
+</g><g class="fu" style="animation-delay:0.58s">
+<text x="183.33333333333334" y="158" font-size="19" font-weight="800" fill="#26233a">8</text>
+<text x="183.33333333333334" y="175" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a19db3">roles</text>
+</g><g class="fu" style="animation-delay:0.66s">
+<text x="330.6666666666667" y="158" font-size="19" font-weight="800" fill="#26233a">3,600+</text>
+<text x="330.6666666666667" y="175" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#a19db3">customers moved</text>
+</g>
+<g class="fi" style="animation-delay:0.90s"><rect x="24.0" y="206" width="63.9" height="20" rx="10" fill="#f8f7fb" stroke="#e3e1ec"/><text x="55.9" y="220" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#625e78">Laravel</text><rect x="93.9" y="206" width="60.7" height="20" rx="10" fill="#f8f7fb" stroke="#e3e1ec"/><text x="124.2" y="220" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#625e78">MySQL</text><rect x="160.6" y="206" width="62.0" height="20" rx="10" fill="#f8f7fb" stroke="#e3e1ec"/><text x="191.6" y="220" text-anchor="middle" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10.5" fill="#625e78">Docker</text></g>
+<clipPath id="p-istana-light-sheen-1"><rect x="4" y="4" width="482" height="242" rx="12"/></clipPath><g clip-path="url(#p-istana-light-sheen-1)"><g transform="skewX(-18)"><rect x="-156" y="-16" width="110" height="282" fill="url(#sweep)" opacity="0.8" style="animation:sheen742 11s cubic-bezier(.45,0,.2,1) 8.60s infinite"/></g></g>
+<text class="fi" style="animation-delay:1.00s" x="466" y="220" text-anchor="end" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" fill="#a19db3">Private client system</text>
 </svg>
