@@ -1,8 +1,10 @@
-<a href="https://kousozo.tech"><picture>
+<a href="https://kousozo.tech">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/masthead-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./cards/masthead-light.svg" />
   <img src="./cards/masthead-dark.svg" width="100%" alt="kou. Al-Ghani Desta Setyawan, Full-Stack Software Engineer, UI/UX Designer and Creative Tech Lead, based in Samarinda, Indonesia" />
-</picture></a>
+</picture>
+</a>
 
 <p align="center">
   <a href="https://kousozo.tech">Portfolio</a> ·
@@ -18,11 +20,13 @@
   <img src="./cards/ticker-dark.svg" width="100%" alt="Kou Index: live numbers with weekly change, contributions this week, ONCE downloads, stars and followers" />
 </picture>
 
-<a href="https://github.com/fk0u/once-home"><picture>
+<a href="https://github.com/fk0u/once-home">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/today-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./cards/today-light.svg" />
   <img src="./cards/today-dark.svg" width="100%" alt="Today on Kou: the latest ONCE release and top stories from my recent GitHub activity" />
-</picture></a>
+</picture>
+</a>
 
 <p>
 <a href="https://kousozo.tech"><picture>
@@ -114,17 +118,21 @@
 </picture>
 </p>
 
-<a href="mailto:hello@kousozo.tech"><picture>
+<a href="mailto:hello@kousozo.tech">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/hire-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./cards/hire-light.svg" />
   <img src="./cards/hire-dark.svg" width="100%" alt="Hire Kou: written quote, 50% deposit, design sign-off, preview link, handover with a 30-day bug warranty. hello@kousozo.tech" />
-</picture></a>
+</picture>
+</a>
 
-<a href="https://kousozo.tech"><picture>
+<a href="https://kousozo.tech">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./cards/footer-light.svg" />
   <img src="./cards/footer-dark.svg" width="100%" alt="Numbers on this page sync from GitHub every 6 hours" />
-</picture></a>
+</picture>
+</a>
 
 <p align="center"><sub>Every panel above is an SVG drawn by <a href="./generator">./generator</a> from live GitHub data, refreshed every 6 hours.</sub></p>
 
