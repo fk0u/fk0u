@@ -80,7 +80,9 @@
   <source media="(prefers-color-scheme: light)" srcset="./cards/hire-light.svg" />
   <img src="./cards/hire-dark.svg" width="100%" alt="Hire Kou: written quote, 50% deposit, design sign-off, preview link, handover with a 30-day bug warranty. hello@kousozo.tech" />
 </picture>
-</a><a href="https://kousozo.tech">
+</a>
+
+<a href="https://kousozo.tech">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./cards/footer-light.svg" />
