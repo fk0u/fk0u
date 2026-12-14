@@ -6,14 +6,6 @@
 </picture>
 </a>
 
-<p align="center">
-  <a href="https://kousozo.tech">Portfolio</a> ·
-  <a href="https://kousozo.tech/cv">CV</a> ·
-  <a href="mailto:hello@kousozo.tech">hello@kousozo.tech</a> ·
-  <a href="https://www.linkedin.com/in/alghani">LinkedIn</a> ·
-  <a href="https://www.instagram.com/kou.sozo">Instagram</a>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/ticker-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./cards/ticker-light.svg" />
