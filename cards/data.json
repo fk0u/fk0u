@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:48:58.226Z",
+  "generatedAt": "2026-12-17T12:59:20.428Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
   "followers": 143,
@@ -7,12 +7,12 @@
   "totalStars": 241,
   "totalForks": 20,
   "contributions": {
-    "total": 5041,
-    "commits": 3730,
-    "pullRequests": 449,
+    "total": 5085,
+    "commits": 3748,
+    "pullRequests": 454,
     "issues": 244,
     "reviews": 5,
-    "restricted": 540,
+    "restricted": 561,
     "days": [
       {
         "date": "2025-12-14",
@@ -1856,8 +1856,8 @@
       },
       {
         "date": "2026-12-17",
-        "count": 14,
-        "level": 1
+        "count": 58,
+        "level": 3
       }
     ]
   },
@@ -1884,17 +1884,17 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 3532922
+      "bytes": 3538588
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "bytes": 3099625
+      "bytes": 3104205
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 1867608
+      "bytes": 1909809
     },
     {
       "name": "Dart",
@@ -1914,12 +1914,26 @@
       "url": "https://github.com/fk0u/once-home",
       "stars": 213,
       "forks": 4,
-      "pushedAt": "2026-12-17T05:31:30Z",
+      "pushedAt": "2026-12-17T12:57:51Z",
       "isFork": false,
       "isArchived": false,
       "language": {
         "name": "Kotlin",
         "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "fk0u",
+      "description": "Config files for my GitHub profile.",
+      "url": "https://github.com/fk0u/fk0u",
+      "stars": 2,
+      "forks": 0,
+      "pushedAt": "2026-12-17T05:49:09Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
       }
     },
     {
@@ -1929,20 +1943,6 @@
       "stars": 1,
       "forks": 0,
       "pushedAt": "2026-12-17T02:20:57Z",
-      "isFork": false,
-      "isArchived": false,
-      "language": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      }
-    },
-    {
-      "name": "fk0u",
-      "description": "Config files for my GitHub profile.",
-      "url": "https://github.com/fk0u/fk0u",
-      "stars": 2,
-      "forks": 0,
-      "pushedAt": "2026-12-16T21:02:03Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4060,9 +4060,21 @@
   ],
   "activity": [
     {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Opened 7 PRs in",
+      "at": "2026-12-17T12:57:54Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged 6 PRs in",
+      "at": "2026-12-17T12:50:20Z"
+    },
+    {
       "kind": "push",
       "repo": "isms-galangan",
-      "detail": "Pushed 8 times to",
+      "detail": "Pushed 7 times to",
       "at": "2026-12-17T02:20:58Z"
     },
     {
@@ -4070,18 +4082,6 @@
       "repo": "lirih",
       "detail": "Pushed 3 times to",
       "at": "2026-12-16T05:01:53Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Merged 4 PRs in",
-      "at": "2026-12-16T03:26:18Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Opened 5 PRs in",
-      "at": "2026-12-15T16:07:15Z"
     },
     {
       "kind": "push",
@@ -4094,7 +4094,7 @@
     "repo": "once-home",
     "tag": "v4.0.6",
     "publishedAt": "2026-12-10T15:56:20Z",
-    "downloads": 5340,
+    "downloads": 5552,
     "releaseCount": 51
   },
   "weather": {
