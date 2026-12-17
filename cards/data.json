@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T12:59:20.428Z",
+  "generatedAt": "2026-12-17T22:02:25.363Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
-  "followers": 143,
+  "followers": 162,
   "publicRepos": 155,
-  "totalStars": 241,
+  "totalStars": 250,
   "totalForks": 20,
   "contributions": {
-    "total": 5085,
-    "commits": 3748,
-    "pullRequests": 454,
-    "issues": 244,
+    "total": 5113,
+    "commits": 3768,
+    "pullRequests": 455,
+    "issues": 245,
     "reviews": 5,
-    "restricted": 561,
+    "restricted": 567,
     "days": [
       {
         "date": "2025-12-14",
@@ -1147,7 +1147,7 @@
       {
         "date": "2026-07-28",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-07-29",
@@ -1232,7 +1232,7 @@
       {
         "date": "2026-08-14",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-15",
@@ -1277,7 +1277,7 @@
       {
         "date": "2026-08-23",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-24",
@@ -1307,7 +1307,7 @@
       {
         "date": "2026-08-29",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-30",
@@ -1362,7 +1362,7 @@
       {
         "date": "2026-09-09",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-10",
@@ -1392,12 +1392,12 @@
       {
         "date": "2026-09-15",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-16",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-17",
@@ -1442,7 +1442,7 @@
       {
         "date": "2026-09-25",
         "count": 22,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-26",
@@ -1557,7 +1557,7 @@
       {
         "date": "2026-10-18",
         "count": 64,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-10-19",
@@ -1662,7 +1662,7 @@
       {
         "date": "2026-11-08",
         "count": 44,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-11-09",
@@ -1677,7 +1677,7 @@
       {
         "date": "2026-11-11",
         "count": 66,
-        "level": 4
+        "level": 3
       },
       {
         "date": "2026-11-12",
@@ -1727,7 +1727,7 @@
       {
         "date": "2026-11-21",
         "count": 44,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-11-22",
@@ -1856,8 +1856,8 @@
       },
       {
         "date": "2026-12-17",
-        "count": 58,
-        "level": 3
+        "count": 86,
+        "level": 4
       }
     ]
   },
@@ -1889,12 +1889,12 @@
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "bytes": 3104205
+      "bytes": 3104347
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 1909809
+      "bytes": 1927355
     },
     {
       "name": "Dart",
@@ -1912,9 +1912,9 @@
       "name": "once-home",
       "description": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
       "url": "https://github.com/fk0u/once-home",
-      "stars": 213,
+      "stars": 222,
       "forks": 4,
-      "pushedAt": "2026-12-17T12:57:51Z",
+      "pushedAt": "2026-12-17T22:01:28Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1928,7 +1928,7 @@
       "url": "https://github.com/fk0u/fk0u",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-17T05:49:09Z",
+      "pushedAt": "2026-12-17T13:06:00Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4062,14 +4062,26 @@
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Opened 7 PRs in",
-      "at": "2026-12-17T12:57:54Z"
+      "detail": "Merged 9 PRs in",
+      "at": "2026-12-17T17:20:48Z"
     },
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Merged 6 PRs in",
-      "at": "2026-12-17T12:50:20Z"
+      "detail": "Opened 8 PRs in",
+      "at": "2026-12-17T17:20:15Z"
+    },
+    {
+      "kind": "issue",
+      "repo": "tiann/iDroid",
+      "detail": "Opened an issue in",
+      "at": "2026-12-17T13:28:18Z"
+    },
+    {
+      "kind": "push",
+      "repo": "once-home",
+      "detail": "Pushed 13 times to",
+      "at": "2026-12-17T13:05:55Z"
     },
     {
       "kind": "push",
@@ -4082,25 +4094,19 @@
       "repo": "lirih",
       "detail": "Pushed 3 times to",
       "at": "2026-12-16T05:01:53Z"
-    },
-    {
-      "kind": "push",
-      "repo": "once-home",
-      "detail": "Pushed 9 times to",
-      "at": "2026-12-15T11:45:51Z"
     }
   ],
   "release": {
     "repo": "once-home",
-    "tag": "v4.0.6",
-    "publishedAt": "2026-12-10T15:56:20Z",
-    "downloads": 5552,
-    "releaseCount": 51
+    "tag": "v4.0.7",
+    "publishedAt": "2026-12-17T17:25:34Z",
+    "downloads": 5650,
+    "releaseCount": 52
   },
   "weather": {
-    "tempC": 31,
-    "code": 51,
-    "humidity": 75,
-    "at": "2026-12-17T05:48:58.226Z"
+    "tempC": 26,
+    "code": 3,
+    "humidity": 93,
+    "at": "2026-12-17T22:02:25.363Z"
   }
 }
