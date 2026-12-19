@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T12:00:17.102Z",
+  "generatedAt": "2026-12-19T17:00:41.436Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
   "followers": 161,
   "publicRepos": 155,
-  "totalStars": 251,
+  "totalStars": 252,
   "totalForks": 20,
   "contributions": {
-    "total": 5228,
-    "commits": 3869,
-    "pullRequests": 461,
+    "total": 5243,
+    "commits": 3882,
+    "pullRequests": 463,
     "issues": 245,
     "reviews": 5,
     "restricted": 575,
@@ -1866,7 +1866,7 @@
       },
       {
         "date": "2026-12-19",
-        "count": 27,
+        "count": 42,
         "level": 2
       }
     ]
@@ -1879,7 +1879,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 26858152
+      "bytes": 26904683
     },
     {
       "name": "Python",
@@ -1894,17 +1894,17 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 3539559
+      "bytes": 3588631
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "bytes": 3160654
+      "bytes": 3170283
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 1927355
+      "bytes": 1941202
     },
     {
       "name": "Dart",
@@ -1922,9 +1922,9 @@
       "name": "once-home",
       "description": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
       "url": "https://github.com/fk0u/once-home",
-      "stars": 223,
+      "stars": 224,
       "forks": 4,
-      "pushedAt": "2026-12-19T11:31:30Z",
+      "pushedAt": "2026-12-19T16:53:43Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1938,7 +1938,7 @@
       "url": "https://github.com/fk0u/fk0u",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-19T05:09:06Z",
+      "pushedAt": "2026-12-19T12:01:20Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4072,20 +4072,20 @@
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Opened 9 PRs in",
-      "at": "2026-12-19T10:59:49Z"
+      "detail": "Opened 14 PRs in",
+      "at": "2026-12-19T16:53:30Z"
     },
     {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Merged 9 PRs in",
-      "at": "2026-12-18T12:26:20Z"
+      "detail": "Merged 13 PRs in",
+      "at": "2026-12-19T16:49:41Z"
     },
     {
       "kind": "push",
       "repo": "once-home",
-      "detail": "Pushed 20 times to",
-      "at": "2026-12-18T12:16:30Z"
+      "detail": "Pushed 21 times to",
+      "at": "2026-12-18T12:26:21Z"
     },
     {
       "kind": "release",
@@ -4114,15 +4114,15 @@
   ],
   "release": {
     "repo": "once-home",
-    "tag": "v4.0.7",
-    "publishedAt": "2026-12-17T17:25:34Z",
-    "downloads": 6298,
-    "releaseCount": 52
+    "tag": "v4.0.8",
+    "publishedAt": "2026-12-19T13:00:57Z",
+    "downloads": 6484,
+    "releaseCount": 53
   },
   "weather": {
-    "tempC": 27,
-    "code": 3,
-    "humidity": 98,
-    "at": "2026-12-19T12:00:17.102Z"
+    "tempC": 26,
+    "code": 80,
+    "humidity": 94,
+    "at": "2026-12-19T17:00:41.436Z"
   }
 }
