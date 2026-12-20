@@ -32,7 +32,7 @@
 <rect x="0" y="0" width="1000" height="224" rx="14" fill="#ffffff" stroke="#e3e1ec"/>
 <g font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="11" fill="#625e78">
   <text x="24" y="24"><tspan fill="#3b4fc4">Portfolio</tspan> · <tspan fill="#3b4fc4">CV</tspan> · <tspan fill="#3b4fc4">Mail</tspan> · <tspan fill="#3b4fc4">LinkedIn</tspan></text>
-  <text x="976" y="24" text-anchor="end">Monday, December 21 · Good evening from Samarinda</text>
+  <text x="976" y="24" text-anchor="end">Monday, December 21 · Good morning from Samarinda</text>
 </g>
 <path d="M16 36H984" stroke="#e3e1ec"/>
 <g transform="translate(26 60) scale(0.3)"><g style="animation:blink 1.1s steps(1,end) 2"><path fill="#26233a" d="M20.72 32H62.72V224H20.72Z"/></g><g style="transform-box:fill-box;animation:slideIn .9s cubic-bezier(.16,1,.3,1) 1.1s both"><path fill="#26233a" d="M86.72 128L182.72 32L239.28 32L143.28 128L239.28 224L182.72 224Z"/></g></g>
