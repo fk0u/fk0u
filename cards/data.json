@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:31:47.936Z",
+  "generatedAt": "2026-12-22T13:57:22.969Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
   "followers": 162,
@@ -7,9 +7,9 @@
   "totalStars": 253,
   "totalForks": 20,
   "contributions": {
-    "total": 5392,
-    "commits": 4016,
-    "pullRequests": 473,
+    "total": 5435,
+    "commits": 4055,
+    "pullRequests": 477,
     "issues": 245,
     "reviews": 5,
     "restricted": 580,
@@ -1831,7 +1831,7 @@
       },
       {
         "date": "2026-12-19",
-        "count": 56,
+        "count": 57,
         "level": 3
       },
       {
@@ -1846,8 +1846,8 @@
       },
       {
         "date": "2026-12-22",
-        "count": 2,
-        "level": 1
+        "count": 44,
+        "level": 2
       }
     ]
   },
@@ -1859,7 +1859,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 26910350
+      "bytes": 26979563
     },
     {
       "name": "Python",
@@ -1874,7 +1874,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 3646759
+      "bytes": 3649390
     },
     {
       "name": "Kotlin",
@@ -1884,7 +1884,7 @@
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 1963670
+      "bytes": 1984718
     },
     {
       "name": "Dart",
@@ -1904,7 +1904,7 @@
       "url": "https://github.com/fk0u/once-home",
       "stars": 225,
       "forks": 4,
-      "pushedAt": "2026-12-22T00:31:30Z",
+      "pushedAt": "2026-12-22T13:31:30Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1913,12 +1913,26 @@
       }
     },
     {
+      "name": "isms-galangan",
+      "description": "ISMS — Integrated Shipyard Management System (prototype) untuk galangan kapal tugboat",
+      "url": "https://github.com/fk0u/isms-galangan",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-22T08:04:55Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
       "name": "fk0u",
       "description": "Config files for my GitHub profile.",
       "url": "https://github.com/fk0u/fk0u",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-21T15:12:31Z",
+      "pushedAt": "2026-12-22T00:34:13Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1938,20 +1952,6 @@
       "language": {
         "name": "Kotlin",
         "color": "#A97BFF"
-      }
-    },
-    {
-      "name": "isms-galangan",
-      "description": "ISMS — Integrated Shipyard Management System (prototype) untuk galangan kapal tugboat",
-      "url": "https://github.com/fk0u/isms-galangan",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-17T02:20:57Z",
-      "isFork": false,
-      "isArchived": false,
-      "language": {
-        "name": "TypeScript",
-        "color": "#3178c6"
       }
     },
     {
@@ -4050,59 +4050,47 @@
   ],
   "activity": [
     {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged 19 PRs in",
+      "at": "2026-12-22T11:35:31Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Opened 19 PRs in",
+      "at": "2026-12-22T10:47:20Z"
+    },
+    {
+      "kind": "push",
+      "repo": "once-home",
+      "detail": "Pushed 36 times to",
+      "at": "2026-12-22T03:49:51Z"
+    },
+    {
       "kind": "release",
       "repo": "lirih",
       "detail": "Released v0.2-dev of",
       "at": "2026-12-21T07:10:46Z"
     },
     {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Merged 15 PRs in",
-      "at": "2026-12-21T06:42:39Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Opened 15 PRs in",
-      "at": "2026-12-21T03:58:46Z"
-    },
-    {
-      "kind": "push",
-      "repo": "once-home",
-      "detail": "Pushed 37 times to",
-      "at": "2026-12-20T12:05:09Z"
-    },
-    {
-      "kind": "release",
-      "repo": "lirih",
-      "detail": "Released v0.1.1-dev of",
-      "at": "2026-12-18T05:41:16Z"
-    },
-    {
       "kind": "push",
       "repo": "lirih",
       "detail": "Pushed 5 times to",
       "at": "2026-12-18T05:30:30Z"
-    },
-    {
-      "kind": "release",
-      "repo": "lirih",
-      "detail": "Released v0.1-dev of",
-      "at": "2026-12-18T05:20:14Z"
     }
   ],
   "release": {
     "repo": "once-home",
     "tag": "v4.0.9",
     "publishedAt": "2026-12-20T12:10:17Z",
-    "downloads": 7416,
+    "downloads": 7585,
     "releaseCount": 54
   },
   "weather": {
     "tempC": 27,
-    "code": 3,
-    "humidity": 87,
-    "at": "2026-12-22T00:31:47.936Z"
+    "code": 2,
+    "humidity": 99,
+    "at": "2026-12-22T13:57:22.969Z"
   }
 }
