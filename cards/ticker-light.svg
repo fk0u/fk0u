@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="52" viewBox="0 0 1000 52" role="img" aria-labelledby="tick-light-t-2 tick-light-d-3" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
 <title id="tick-light-t-2">Kou Index: live numbers</title>
-<desc id="tick-light-d-3">This week: 488 contributions; ONCE downloads: 9,368 (up 3,070 this week); Stars: 266 (up 15 this week); Followers: 163 (up 2 this week); Streak: 33 days; 12 months: 5,685 contributions; Public repos: 157; ONCE: v4.0.9; Samarinda: 27°C cloudy</desc>
+<desc id="tick-light-d-3">This week: 447 contributions; ONCE downloads: 9,496 (up 3,198 this week); Stars: 266 (up 15 this week); Followers: 164 (up 3 this week); Streak: 34 days; 12 months: 5,701 contributions; Public repos: 157; ONCE: v4.0.9; Samarinda: 32°C cloudy</desc>
 <style>@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}@keyframes fadeIn{from{opacity:0}}@keyframes growX{from{transform:scaleX(0)}}@keyframes growY{from{transform:scaleY(0)}}@keyframes pop{from{opacity:0;transform:scale(.2)}}@keyframes pulse{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.8)}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes slideIn{from{opacity:0;transform:translateX(-26px)}}.fu{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) both}.fi{animation:fadeIn .9s ease-out both}.gx{transform-box:fill-box;transform-origin:left center;animation:growX 1.1s cubic-bezier(.16,1,.3,1) both}.gy{transform-box:fill-box;transform-origin:center bottom;animation:growY .9s cubic-bezier(.16,1,.3,1) both}.pp{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}.od{animation-duration:1.6s;animation-timing-function:cubic-bezier(.16,1,.3,1);animation-fill-mode:both}@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-1890px)}}@keyframes shine{0%{transform:translateX(0)}100%{transform:translateX(1400px)}}.shine{animation:shine 1.6s cubic-bezier(.4,0,.2,1) both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs>
   <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
@@ -33,11 +33,11 @@
 <clipPath id="tick-light-clip-1"><rect x="128" y="0" width="864" height="52"/></clipPath>
 <g clip-path="url(#tick-light-clip-1)"><g transform="translate(146 0)"><g style="animation:marquee 40.5s linear infinite"><g transform="translate(0 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">THIS WEEK</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">488 contributions</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">447 contributions</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(210 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">ONCE DOWNLOADS</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">9,368 <tspan font-size="12" fill="#2f8a4e">▲ 3,070</tspan></text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">9,496 <tspan font-size="12" fill="#2f8a4e">▲ 3,198</tspan></text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(420 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">STARS</text>
@@ -45,15 +45,15 @@
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(630 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">FOLLOWERS</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">163 <tspan font-size="12" fill="#2f8a4e">▲ 2</tspan></text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">164 <tspan font-size="12" fill="#2f8a4e">▲ 3</tspan></text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(840 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">STREAK</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">33 days</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">34 days</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(1050 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">12 MONTHS</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">5,685 contributions</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">5,701 contributions</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(1260 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">PUBLIC REPOS</text>
@@ -65,15 +65,15 @@
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(1680 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">SAMARINDA</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">27°C cloudy</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">32°C cloudy</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(1890 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">THIS WEEK</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">488 contributions</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">447 contributions</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(2100 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">ONCE DOWNLOADS</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">9,368 <tspan font-size="12" fill="#2f8a4e">▲ 3,070</tspan></text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">9,496 <tspan font-size="12" fill="#2f8a4e">▲ 3,198</tspan></text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(2310 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">STARS</text>
@@ -81,15 +81,15 @@
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(2520 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">FOLLOWERS</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">163 <tspan font-size="12" fill="#2f8a4e">▲ 2</tspan></text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">164 <tspan font-size="12" fill="#2f8a4e">▲ 3</tspan></text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(2730 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">STREAK</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">33 days</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">34 days</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(2940 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">12 MONTHS</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">5,685 contributions</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">5,701 contributions</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(3150 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">PUBLIC REPOS</text>
@@ -101,7 +101,7 @@
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g><g transform="translate(3570 0)">
 <text x="0" y="22" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" letter-spacing=".6" fill="#625e78">SAMARINDA</text>
-<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">27°C cloudy</text>
+<text x="0" y="40" font-size="15" font-weight="700" fill="#26233a">32°C cloudy</text>
 <path d="M192 14V42" stroke="#e3e1ec"/>
 </g></g></g></g>
 <path d="M1 12a11.5 11.5 0 0 1 11.5-11.5H128V51.5H12.5A11.5 11.5 0 0 1 1 40Z" fill="url(#mhead)"/>
