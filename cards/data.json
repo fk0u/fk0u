@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T07:02:08.227Z",
+  "generatedAt": "2026-12-29T19:55:57.315Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
   "followers": 163,
   "publicRepos": 157,
-  "totalStars": 270,
+  "totalStars": 271,
   "totalForks": 19,
   "contributions": {
-    "total": 5892,
-    "commits": 4468,
-    "pullRequests": 505,
+    "total": 6000,
+    "commits": 4560,
+    "pullRequests": 521,
     "issues": 245,
     "reviews": 5,
     "restricted": 595,
@@ -1751,7 +1751,7 @@
       },
       {
         "date": "2026-12-10",
-        "count": 75,
+        "count": 76,
         "level": 4
       },
       {
@@ -1791,7 +1791,7 @@
       },
       {
         "date": "2026-12-18",
-        "count": 85,
+        "count": 90,
         "level": 4
       },
       {
@@ -1846,8 +1846,8 @@
       },
       {
         "date": "2026-12-29",
-        "count": 27,
-        "level": 2
+        "count": 129,
+        "level": 4
       }
     ]
   },
@@ -1859,12 +1859,17 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 27611874
+      "bytes": 27630261
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 13659764
+      "bytes": 13664732
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "bytes": 4380457
     },
     {
       "name": "PHP",
@@ -1872,19 +1877,14 @@
       "bytes": 4273550
     },
     {
-      "name": "Kotlin",
-      "color": "#A97BFF",
-      "bytes": 4179051
-    },
-    {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 3705752
+      "bytes": 3737366
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 2505201
+      "bytes": 2581425
     },
     {
       "name": "Dart",
@@ -1902,14 +1902,28 @@
       "name": "once-home",
       "description": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
       "url": "https://github.com/fk0u/once-home",
-      "stars": 241,
+      "stars": 242,
       "forks": 3,
-      "pushedAt": "2026-12-29T07:01:25Z",
+      "pushedAt": "2026-12-29T19:31:31Z",
       "isFork": false,
       "isArchived": false,
       "language": {
         "name": "Kotlin",
         "color": "#A97BFF"
+      }
+    },
+    {
+      "name": "fk0u",
+      "description": "Config files for my GitHub profile.",
+      "url": "https://github.com/fk0u/fk0u",
+      "stars": 2,
+      "forks": 0,
+      "pushedAt": "2026-12-29T07:02:18Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
       }
     },
     {
@@ -1919,20 +1933,6 @@
       "stars": 1,
       "forks": 0,
       "pushedAt": "2026-12-29T05:54:23Z",
-      "isFork": false,
-      "isArchived": false,
-      "language": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      }
-    },
-    {
-      "name": "fk0u",
-      "description": "Config files for my GitHub profile.",
-      "url": "https://github.com/fk0u/fk0u",
-      "stars": 2,
-      "forks": 0,
-      "pushedAt": "2026-12-28T22:25:33Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4078,22 +4078,34 @@
   ],
   "activity": [
     {
+      "kind": "issue",
+      "repo": "once-home",
+      "detail": "Opened an issue in",
+      "at": "2026-12-29T18:42:31Z"
+    },
+    {
       "kind": "pr",
       "repo": "once-home",
-      "detail": "Merged 25 PRs in",
-      "at": "2026-12-29T05:13:24Z"
+      "detail": "Merged 29 PRs in",
+      "at": "2026-12-29T16:23:44Z"
+    },
+    {
+      "kind": "push",
+      "repo": "once-home",
+      "detail": "Pushed 18 times to",
+      "at": "2026-12-29T16:23:37Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Opened 26 PRs in",
+      "at": "2026-12-29T16:10:59Z"
     },
     {
       "kind": "pr",
       "repo": "isms-galangan",
       "detail": "Merged 3 PRs in",
       "at": "2026-12-29T04:49:12Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Opened 24 PRs in",
-      "at": "2026-12-29T04:44:27Z"
     },
     {
       "kind": "pr",
@@ -4106,31 +4118,19 @@
       "repo": "isms-galangan",
       "detail": "Pushed 2 times to",
       "at": "2026-12-28T10:26:16Z"
-    },
-    {
-      "kind": "push",
-      "repo": "once-home",
-      "detail": "Pushed 15 times to",
-      "at": "2026-12-24T14:15:00Z"
-    },
-    {
-      "kind": "push",
-      "repo": "jasdor-ikyy",
-      "detail": "Pushed 6 times to",
-      "at": "2026-12-23T05:12:02Z"
     }
   ],
   "release": {
     "repo": "once-home",
-    "tag": "v4.0.9",
-    "publishedAt": "2026-12-20T12:10:17Z",
-    "downloads": 10493,
-    "releaseCount": 54
+    "tag": "v4.1.0",
+    "publishedAt": "2026-12-29T16:30:40Z",
+    "downloads": 10707,
+    "releaseCount": 55
   },
   "weather": {
-    "tempC": 30,
-    "code": 51,
-    "humidity": 73,
-    "at": "2026-12-29T07:02:08.227Z"
+    "tempC": 26,
+    "code": 2,
+    "humidity": 98,
+    "at": "2026-12-29T19:55:57.315Z"
   }
 }
