@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:55:57.315Z",
+  "generatedAt": "2026-12-30T06:19:42.686Z",
   "login": "fk0u",
   "name": "Al-Ghani Desta Setyawan",
   "followers": 163,
@@ -7,10 +7,10 @@
   "totalStars": 271,
   "totalForks": 19,
   "contributions": {
-    "total": 6000,
-    "commits": 4560,
-    "pullRequests": 521,
-    "issues": 245,
+    "total": 6039,
+    "commits": 4591,
+    "pullRequests": 528,
+    "issues": 246,
     "reviews": 5,
     "restricted": 595,
     "days": [
@@ -1846,20 +1846,25 @@
       },
       {
         "date": "2026-12-29",
-        "count": 129,
+        "count": 137,
         "level": 4
+      },
+      {
+        "date": "2026-12-30",
+        "count": 31,
+        "level": 2
       }
     ]
   },
   "streak": {
-    "current": 37,
+    "current": 38,
     "longest": 50
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 27630261
+      "bytes": 27649398
     },
     {
       "name": "Python",
@@ -1869,7 +1874,7 @@
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "bytes": 4380457
+      "bytes": 4385368
     },
     {
       "name": "PHP",
@@ -1879,12 +1884,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 3737366
+      "bytes": 3739867
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "bytes": 2581425
+      "bytes": 2581983
     },
     {
       "name": "Dart",
@@ -1899,12 +1904,26 @@
   ],
   "repos": [
     {
+      "name": "isms-galangan",
+      "description": "ISMS — Integrated Shipyard Management System (prototype) untuk galangan kapal tugboat",
+      "url": "https://github.com/fk0u/isms-galangan",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-30T06:13:53Z",
+      "isFork": false,
+      "isArchived": false,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      }
+    },
+    {
       "name": "once-home",
       "description": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
       "url": "https://github.com/fk0u/once-home",
       "stars": 242,
       "forks": 3,
-      "pushedAt": "2026-12-29T19:31:31Z",
+      "pushedAt": "2026-12-30T06:01:35Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -1918,21 +1937,7 @@
       "url": "https://github.com/fk0u/fk0u",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-29T07:02:18Z",
-      "isFork": false,
-      "isArchived": false,
-      "language": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      }
-    },
-    {
-      "name": "isms-galangan",
-      "description": "ISMS — Integrated Shipyard Management System (prototype) untuk galangan kapal tugboat",
-      "url": "https://github.com/fk0u/isms-galangan",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-29T05:54:23Z",
+      "pushedAt": "2026-12-29T19:56:08Z",
       "isFork": false,
       "isArchived": false,
       "language": {
@@ -4078,40 +4083,40 @@
   ],
   "activity": [
     {
+      "kind": "pr",
+      "repo": "isms-galangan",
+      "detail": "Merged 5 PRs in",
+      "at": "2026-12-30T06:13:54Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "isms-galangan",
+      "detail": "Opened 5 PRs in",
+      "at": "2026-12-30T06:00:06Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Opened 24 PRs in",
+      "at": "2026-12-30T05:07:49Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "once-home",
+      "detail": "Merged 27 PRs in",
+      "at": "2026-12-30T04:23:42Z"
+    },
+    {
       "kind": "issue",
       "repo": "once-home",
       "detail": "Opened an issue in",
       "at": "2026-12-29T18:42:31Z"
     },
     {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Merged 29 PRs in",
-      "at": "2026-12-29T16:23:44Z"
-    },
-    {
       "kind": "push",
       "repo": "once-home",
-      "detail": "Pushed 18 times to",
+      "detail": "Pushed 19 times to",
       "at": "2026-12-29T16:23:37Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "once-home",
-      "detail": "Opened 26 PRs in",
-      "at": "2026-12-29T16:10:59Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "isms-galangan",
-      "detail": "Merged 3 PRs in",
-      "at": "2026-12-29T04:49:12Z"
-    },
-    {
-      "kind": "pr",
-      "repo": "isms-galangan",
-      "detail": "Opened 3 PRs in",
-      "at": "2026-12-29T04:34:39Z"
     },
     {
       "kind": "push",
@@ -4124,13 +4129,13 @@
     "repo": "once-home",
     "tag": "v4.1.0",
     "publishedAt": "2026-12-29T16:30:40Z",
-    "downloads": 10707,
+    "downloads": 10857,
     "releaseCount": 55
   },
   "weather": {
-    "tempC": 26,
-    "code": 2,
-    "humidity": 98,
-    "at": "2026-12-29T19:55:57.315Z"
+    "tempC": 30,
+    "code": 51,
+    "humidity": 79,
+    "at": "2026-12-30T06:19:42.686Z"
   }
 }
